@@ -262,7 +262,7 @@ function ImportedSectionIdentityArchive() {
             <div className="relative overflow-hidden lg:col-span-7">
               <div className="reveal-text py-2">
                 <p className="font-sans text-xs font-light uppercase tracking-[0.3em] opacity-70">Cultural Relevance as a Luxury Strategy</p>
-                <h3 className={"mt-4 \x66ont-serif text-[clamp(2.8rem,8vw,7rem)] font-normal leading-[0.85] tracking-tight"} id="matieres-fecales-title">Matières Fécales</h3>
+                <h3 className={"mt-4 \x66ont-serif text-[clamp(2.8rem,8vw,7rem)] font-normal leading-[0.85] tracking-tight"} id="matieres-fecales-title"><MovingWords text="Matières Fécales" /></h3>
                 <p className={"mt-8 max-w-xl \x66ont-serif text-2xl font-light italic leading-snug sm:text-3xl"}>What happens when a luxury label sells a point of view on the world, not just clothes?</p>
                 <p className="mt-6 font-sans text-sm font-light uppercase tracking-[0.15em]"><span className="opacity-60">Psychological lens — </span>Social identity, representation and belonging</p>
               </div>
@@ -343,7 +343,7 @@ function ImportedSectionIdentityArchive() {
             <div className={"relative overflow-hidden lg:col-span-7 \x6cg:\x6frder-2"}>
               <div className="reveal-text py-2">
                 <p className="font-sans text-xs font-light uppercase tracking-[0.3em] opacity-70">The Luxury of Knowing</p>
-                <h3 className={"mt-4 \x66ont-serif text-[clamp(2.8rem,8vw,7rem)] font-normal leading-[0.85] tracking-tight"} id="aesop-title">Aesop</h3>
+                <h3 className={"mt-4 \x66ont-serif text-[clamp(2.8rem,8vw,7rem)] font-normal leading-[0.85] tracking-tight"} id="aesop-title"><MovingWords text="Aesop" /></h3>
                 <p className="mt-6 font-sans text-sm font-light uppercase tracking-[0.15em]"><span className="opacity-60">Psychological lens — </span>Illusion of control and perceived competence</p>
               </div>
               <div className={"curtain \x74o-right absolute inset-0 overflow-hidden \x62g-charcoal"} />
@@ -424,7 +424,7 @@ function ImportedSectionIdentityArchive() {
             <div className="relative overflow-hidden lg:col-span-12">
               <div className="reveal-text py-2">
                 <p className="font-sans text-xs font-light uppercase tracking-[0.3em] opacity-70">Original brand concept — an adaptive concealer</p>
-                <h3 className={"mt-4 \x66ont-serif text-[clamp(2.8rem,8vw,7rem)] font-normal leading-[0.85] tracking-tight"} id="concept-title">Chroma Intelligence</h3>
+                <h3 className={"mt-4 \x66ont-serif text-[clamp(2.8rem,8vw,7rem)] font-normal leading-[0.85] tracking-tight"} id="concept-title"><MovingWords text="Chroma Intelligence" /></h3>
                 <p className="mt-8 max-w-lg font-sans text-xs font-light uppercase leading-loose tracking-[0.2em] sm:text-sm">What if the thing people are asked to hide became the starting point of luxury?</p>
                 <p className="mt-6 font-sans text-sm font-light uppercase tracking-[0.15em]"><span className="opacity-60">Psychological lens — </span>Need for uniqueness, ritual and effort justification</p>
               </div>
@@ -496,7 +496,7 @@ function ImportedSectionIdentityArchive() {
             <div className="relative overflow-hidden lg:col-span-7">
               <div className="reveal-text py-2">
                 <p className="font-sans text-xs font-light uppercase tracking-[0.3em] opacity-70">Anti-fashion</p>
-                <h3 className={"mt-4 \x66ont-serif text-[clamp(2.8rem,8vw,7rem)] font-normal leading-[0.85] tracking-tight"} id="anti-fashion-title">Belonging Through Rebellion</h3>
+                <h3 className={"mt-4 \x66ont-serif text-[clamp(2.8rem,8vw,7rem)] font-normal leading-[0.85] tracking-tight"} id="anti-fashion-title"><MovingWords text="Belonging Through Rebellion" /></h3>
                 <p className="mt-5 font-sans text-sm font-light uppercase tracking-[0.15em]">Rick Owens · Comme des Garçons · Maison Margiela · Junya Watanabe</p>
                 <p className="mt-6 font-sans text-sm font-light uppercase tracking-[0.15em]"><span className="opacity-60">Psychological lens — </span>Optimal distinctiveness — to feel different while still belonging</p>
               </div>
@@ -626,7 +626,7 @@ function ImportedSectionIdentityArchive() {
             <div className="relative overflow-hidden lg:col-span-7">
               <div className="reveal-text py-2">
                 <p className="font-sans text-xs font-light uppercase tracking-[0.3em] opacity-70">The Philosophy of Time as the Ultimate Luxury</p>
-                <h3 className={"mt-4 \x66ont-serif text-[clamp(2.8rem,8vw,7rem)] font-normal leading-[0.85] tracking-tight"} id="dom-perignon-title">Dom Pérignon</h3>
+                <h3 className={"mt-4 \x66ont-serif text-[clamp(2.8rem,8vw,7rem)] font-normal leading-[0.85] tracking-tight"} id="dom-perignon-title"><MovingWords text="Dom Pérignon" /></h3>
                 <p className={"mt-8 max-w-xl \x66ont-serif text-2xl font-light italic leading-snug sm:text-3xl"}>How do you put a price on something no one can buy back?</p>
                 <p className="mt-6 font-sans text-sm font-light uppercase tracking-[0.15em]"><span className="opacity-60">Psychological lens — </span>Perceived value, scarcity and the meaning attached to time</p>
               </div>
@@ -702,7 +702,7 @@ function ImportedSectionIdentityArchive() {
             <div className={"relative overflow-hidden lg:col-span-7 \x6cg:\x6frder-2"}>
               <div className="reveal-text py-2">
                 <p className="font-sans text-xs font-light uppercase tracking-[0.3em] opacity-70">Shock Value in the Attention Economy</p>
-                <h3 className={"mt-4 \x66ont-serif text-[clamp(2.8rem,8vw,7rem)] font-normal leading-[0.85] tracking-tight"} id="erd-title">Enfants Riches Déprimés</h3>
+                <h3 className={"mt-4 \x66ont-serif text-[clamp(2.8rem,8vw,7rem)] font-normal leading-[0.85] tracking-tight"} id="erd-title"><MovingWords text="Enfants Riches Déprimés" /></h3>
                 <p className="mt-6 font-sans text-sm font-light uppercase tracking-[0.15em]"><span className="opacity-60">Psychological lens — </span>Attention, expectation violation and group identity</p>
               </div>
               <div className={"curtain \x74o-right absolute inset-0 overflow-hidden \x62g-charcoal"} />
@@ -783,7 +783,7 @@ function ImportedSectionPsychologyCultureStrategy() {
             <div className="relative h-full overflow-hidden p-6 sm:p-10 is-in">
               <div className="reveal-text" style={{ transitionDelay: "0.4s" }}>
                 <span className={"\x66ont-serif text-6xl font-normal italic"}>I</span>
-                <h3 className="mt-6 font-sans text-xl font-normal uppercase tracking-[0.15em]">Ask</h3>
+                <h3 className="mt-6 font-sans text-xl font-normal uppercase tracking-[0.15em]"><MovingWords text="Ask" /></h3>
                 <p className={"mt-4 font-sans text-lg font-light leading-relaxed \x74ext-paper/\x380"}>Start with a question: why do people choose, desire or identify with something?</p>
               </div>
               <div className={"curtain \x74o-right absolute inset-0 \x62g-charcoal"} style={{ transitionDelay: "0s" }} />
@@ -793,7 +793,7 @@ function ImportedSectionPsychologyCultureStrategy() {
             <div className="relative h-full overflow-hidden p-6 sm:p-10 is-in">
               <div className="reveal-text" style={{ transitionDelay: "0.55s" }}>
                 <span className={"\x66ont-serif text-6xl font-normal italic"}>II</span>
-                <h3 className="mt-6 font-sans text-xl font-normal uppercase tracking-[0.15em]">Look closer</h3>
+                <h3 className="mt-6 font-sans text-xl font-normal uppercase tracking-[0.15em]"><MovingWords text="Look closer" /></h3>
                 <p className={"mt-4 font-sans text-lg font-light leading-relaxed \x74ext-paper/\x380"}>Study the psychological and cultural forces behind that behaviour — identity, belonging, status, uncertainty.</p>
               </div>
               <div className={"curtain \x74o-right absolute inset-0 \x62g-charcoal"} style={{ transitionDelay: "0.15s" }} />
@@ -803,7 +803,7 @@ function ImportedSectionPsychologyCultureStrategy() {
             <div className="relative h-full overflow-hidden p-6 sm:p-10 is-in">
               <div className="reveal-text" style={{ transitionDelay: "0.7s" }}>
                 <span className={"\x66ont-serif text-6xl font-normal italic"}>III</span>
-                <h3 className="mt-6 font-sans text-xl font-normal uppercase tracking-[0.15em]">Translate</h3>
+                <h3 className="mt-6 font-sans text-xl font-normal uppercase tracking-[0.15em]"><MovingWords text="Translate" /></h3>
                 <p className={"mt-4 font-sans text-lg font-light leading-relaxed \x74ext-paper/\x380"}>Turn the observation into a brand strategy or positioning opportunity. Interpretations, not proven findings.</p>
               </div>
               <div className={"curtain \x74o-right absolute inset-0 \x62g-charcoal"} style={{ transitionDelay: "0.3s" }} />
