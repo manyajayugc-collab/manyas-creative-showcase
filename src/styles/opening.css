@@ -41,7 +41,7 @@
 #about p, #contact p, #contact a, #contact a span, #contact footer, #about > div p { font-weight: 600; }
 #contact h2 { line-height: 1.02; }
 #about .reveal-text, #contact .reveal-text { font-weight: inherit; }
-.motion-line { display: inline; }
+.motion-line { display: inline-block; max-width: 100%; }
 .motion-word { display: inline-block; white-space: pre; }
 .motion-line.is-visible .motion-word { animation: word-arrival 1.15s var(--ease-editorial) both; animation-delay: calc(var(--word-order, 0) * 100ms); }
 @keyframes word-arrival { from { opacity: .2; transform: translateY(.65em) rotate(3deg); } to { opacity: 1; transform: translateY(0) rotate(0); } }
