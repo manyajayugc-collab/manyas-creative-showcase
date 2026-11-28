@@ -1,0 +1,4 @@
+export const OPENING_ROLL_MS = 2400;
+export const OPENING_ZOOM_MS = 4000;
+export const OPENING_FADE_MS = 600;
+export const OPENING_TOTAL_MS = OPENING_ROLL_MS + OPENING_ZOOM_MS + OPENING_FADE_MS;

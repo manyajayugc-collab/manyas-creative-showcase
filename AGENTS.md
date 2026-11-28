@@ -31,3 +31,4 @@ use the editor.
 
 ## Imported portfolio
 - Keep imported page markup and interactions in its TanStack route, with source CSS and local media separate, to preserve source structure and visual fidelity.
+- Keep opening timing in a tested shared constant and uploaded editorial photographs in CDN asset pointers, so animation timing and media remain consistent.
