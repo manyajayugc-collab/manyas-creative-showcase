@@ -1,7 +1,22 @@
-import { useEffect, useState, type CSSProperties } from "react";
+import { useCallback, useEffect, useState, type CSSProperties } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/site.css?raw";
 import openingCSS from "../styles/opening.css?raw";
+import { OPENING_ROLL_MS, OPENING_ZOOM_MS, OPENING_TOTAL_MS } from "../lib/portfolio-motion";
+import editorial01 from "../assets/editorial/editorial-01-00.jpg.asset.json";
+import editorial02 from "../assets/editorial/editorial-02-00.jpg.asset.json";
+import editorial03 from "../assets/editorial/editorial-03-00.jpg.asset.json";
+import editorial04 from "../assets/editorial/editorial-04-00.jpg.asset.json";
+import editorial05 from "../assets/editorial/editorial-05-00.jpg.asset.json";
+import editorial06 from "../assets/editorial/editorial-06-00.jpg.asset.json";
+import editorial07 from "../assets/editorial/editorial-07-00.jpg.asset.json";
+import editorial08 from "../assets/editorial/editorial-08-00.jpg.asset.json";
+import editorial09 from "../assets/editorial/editorial-09-00.jpg.asset.json";
+import editorial10 from "../assets/editorial/editorial-10-00.jpg.asset.json";
+import editorial11 from "../assets/editorial/editorial-11-00.jpg.asset.json";
+import editorial12 from "../assets/editorial/editorial-12-00.jpg.asset.json";
+
+const editorialImages = [editorial01.url, editorial02.url, editorial03.url, editorial04.url, editorial05.url, editorial06.url, editorial07.url, editorial08.url, editorial09.url, editorial10.url, editorial11.url, editorial12.url];
 
 export const Route = createFileRoute("/")({
   head: () => ({ meta: [
@@ -18,6 +33,8 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   const [scrollProgress, setScrollProgress] = useState(0);
+  const [entered, setEntered] = useState(false);
+  const enterPortfolio = useCallback(() => setEntered(true), []);
   useEffect(() => {
     const update = () => {
       const range = document.documentElement.scrollHeight - window.innerHeight;
@@ -35,8 +52,8 @@ function Index() {
     <>
       <style>{capturedCSS}</style>
       <style>{openingCSS}</style>
-      <PortfolioOpening />
-      <main>
+      <PortfolioOpening onEntered={enterPortfolio} />
+      <main className={entered ? "portfolio-entered" : "portfolio-waiting"}>
         <div className={"fixed left-0 top-0 z-[60] h-[3px] w-full \x6frigin-left \x73cale-x-0 \x62g-paper \x6dix-blend-difference"} style={{ transform: `scaleX(${scrollProgress})` }} aria-hidden="true" />
         <header className={"fixed \x69nset-x-0 top-0 z-50 text-paper \x6dix-blend-difference"}>
           <nav className="flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]" aria-label="Main">
@@ -59,7 +76,7 @@ function Index() {
         </header>
         <ImportedSectionManyaJayabalan />
         <section className={"paper lace-page \x73croll-mt-0 px-5 py-24 sm:px-10 sm:py-36"} id="about">
-          <div className="lace-backdrop lace-backdrop-left" style={{ backgroundImage: "url(\"/site-assets/fabfdac91050d033.png\")" }} aria-hidden="true" />
+          <div className="full-page-lace" aria-hidden="true" />
           <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-12">
             <div className="lg:col-span-3">
               <p className="font-sans text-xs font-light uppercase tracking-[0.3em]">§ About</p>
@@ -67,10 +84,10 @@ function Index() {
             <div className="lg:col-span-9 is-in">
               <h2 className={"\x66ont-serif text-[clamp(2.6rem,6vw,5.5rem)] font-light leading-[0.98] tracking-[-0.02em]"}>
                 <span className="block overflow-hidden">
-                  <span className="reveal-text block">Brands sell objects.</span>
+                  <span className="reveal-text block"><MovingWords text="Brands sell objects." /></span>
                 </span>
                 <span className="block overflow-hidden">
-                  <span className="reveal-text block italic">People buy meaning.</span>
+                  <span className="reveal-text block italic"><MovingWords text="People buy meaning." /></span>
                 </span>
               </h2>
               <div className={"reveal-text mt-12 grid gap-8 \x62order-t \x62order-ink/\x320 pt-10 font-sans text-base font-light leading-[1.8] tracking-[0.01em] text-charcoal sm:grid-cols-2 \x73m:\x74ext-[\x31.\x305rem]"}>
@@ -90,30 +107,34 @@ function Index() {
   );
 }
 
-function PortfolioOpening() {
+function PortfolioOpening({ onEntered }: { onEntered: () => void }) {
   const [phase, setPhase] = useState("rolling");
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       setPhase("done");
+      onEntered();
       return;
     }
-    const zoom = window.setTimeout(() => setPhase("zooming"), 3200);
-    const reveal = window.setTimeout(() => setPhase("revealing"), 4800);
-    const done = window.setTimeout(() => setPhase("done"), 5250);
+    const zoom = window.setTimeout(() => setPhase("zooming"), OPENING_ROLL_MS);
+    const reveal = window.setTimeout(() => setPhase("revealing"), OPENING_ROLL_MS + OPENING_ZOOM_MS);
+    const done = window.setTimeout(() => { setPhase("done"); onEntered(); }, OPENING_TOTAL_MS);
     return () => { window.clearTimeout(zoom); window.clearTimeout(reveal); window.clearTimeout(done); };
-  }, []);
+  }, [onEntered]);
   if (phase === "done") return null;
   return (
     <div className={`portfolio-opening opening-${phase}`} role="button" tabIndex={0}
       aria-label="Enter Manya Jayabalan’s portfolio" data-opening-phase={phase}
-      onClick={() => setPhase("done")}
-      onKeyDown={(event) => { if (["Enter", " ", "Escape"].includes(event.key)) { event.preventDefault(); setPhase("done"); } }}>
+      style={{ "--opening-zoom-duration": `${OPENING_ZOOM_MS}ms` } as CSSProperties}
+      onClick={() => { setPhase("done"); onEntered(); }}
+      onKeyDown={(event) => { if (["Enter", " ", "Escape"].includes(event.key)) { event.preventDefault(); setPhase("done"); onEntered(); } }}>
       <div className="opening-scene" aria-hidden="true">
-        {Array.from({ length: 6 }, (_, row) => (
+        {Array.from({ length: 8 }, (_, row) => (
           <div className={`opening-row opening-row-${row}`} key={row}>
-            {Array.from({ length: 6 }, (_, col) => {
-              const frame = String(row * 6 + col + 1).padStart(2, "0");
-              return <figure className="opening-still" key={frame}><img src={`/site-assets/opening-${frame}.webp`} alt="" decoding="async" loading="eager" draggable={false} /><span className="opening-frame-number">{frame}</span></figure>;
+            {Array.from({ length: 8 }, (_, col) => {
+              const index = row * 8 + col;
+              const frame = String((index % 36) + 1).padStart(2, "0");
+              const image = index % 2 === 0 ? editorialImages[(index / 2) % editorialImages.length] : `/site-assets/opening-${frame}.webp`;
+              return <figure className="opening-still" key={frame}><img src={image} alt="" decoding="async" loading="eager" draggable={false} /><span className="opening-frame-number">{frame}</span></figure>;
             })}
           </div>
         ))}
@@ -121,6 +142,10 @@ function PortfolioOpening() {
       <div className="opening-destination" aria-hidden="true"><img className="archive" src="/site-assets/07e0443d0bf71256.jpg" alt="" /><div className="opening-destination-shade" /></div>
     </div>
   );
+}
+
+function MovingWords({ text }: { text: string }) {
+  return <>{text.split(" ").map((word, index) => <span className="motion-word" key={`${word}-${index}`} style={{ "--word-order": index } as CSSProperties}>{word}{" "}</span>)}</>;
 }
 
 function ImportedSectionManyaJayabalan() {
@@ -212,13 +237,11 @@ function ImportedSectionIdentityArchive() {
   return (
     <section id="work" aria-labelledby="work-title">
       <div className="paper lace-page relative px-5 pb-12 pt-24 sm:px-10 sm:pb-16 sm:pt-32 is-in">
-        <div className="lace-backdrop lace-backdrop-left" style={{ backgroundImage: "url(\"/site-assets/fabfdac91050d033.png\")" }} aria-hidden="true" />
         <div className={"mx-auto max-w-7xl \x62order-b \x62order-ink/\x320 pb-6"}>
-          <h2 className={"reveal-text \x66ont-serif text-[clamp(2.4rem,8vw,6.5rem)] font-light uppercase leading-[0.95] tracking-[0.01em]"} id="work-title">Identity Archive</h2>
+          <h2 className={"reveal-text \x66ont-serif text-[clamp(2.4rem,8vw,6.5rem)] font-light uppercase leading-[0.95] tracking-[0.01em]"} id="work-title"><MovingWords text="Identity Archive" /></h2>
         </div>
       </div>
       <article className={"paper text-ink \x73croll-mt-0 overflow-hidden px-5 py-20 sm:px-10 sm:py-32"} id="matieres-fecales" aria-labelledby="matieres-fecales-title">
-        <div className="lace-backdrop lace-backdrop-right" style={{ backgroundImage: "url(\"/site-assets/fabfdac91050d033.png\")" }} aria-hidden="true" />
         <div className="mx-auto max-w-7xl">
           <div className={"flex items-baseline justify-between \x62order-b-2 \x62order-ink pb-3 font-sans text-[11px] font-light uppercase tracking-[0.3em]"}>
             <span>Study № 01</span>
@@ -784,7 +807,7 @@ function ImportedSectionPsychologyCultureStrategy() {
 function ImportedSectionLetSTalkmeaning() {
   return (
     <section className="paper lace-page flex min-h-[100svh] flex-col px-5 pb-8 pt-24 sm:px-10 sm:pt-32" id="contact">
-      <div className="lace-backdrop lace-backdrop-right" style={{ backgroundImage: "url(\"/site-assets/fabfdac91050d033.png\")" }} aria-hidden="true" />
+      <div className="full-page-lace" aria-hidden="true" />
       <div className="mx-auto flex w-full max-w-7xl flex-1 flex-col">
         <div className={"flex items-baseline justify-between \x62order-b-2 \x62order-ink pb-4 font-sans text-xs font-light uppercase tracking-[0.3em]"}>
           <span>§ Contact</span>
@@ -793,10 +816,10 @@ function ImportedSectionLetSTalkmeaning() {
         <div className="py-10 sm:py-16 is-in">
           <h2 className={"\x66ont-serif text-[clamp(3.2rem,13vw,12rem)] font-normal uppercase leading-[0.8] tracking-tight"}>
             <span className="block overflow-hidden">
-              <span className="reveal-text block">Let’s talk</span>
+              <span className="reveal-text block"><MovingWords text="Let’s talk" /></span>
             </span>
             <span className="block overflow-hidden">
-              <span className="reveal-text block italic">meaning.</span>
+              <span className="reveal-text block italic"><MovingWords text="meaning." /></span>
             </span>
           </h2>
         </div>
@@ -812,7 +835,7 @@ function ImportedSectionLetSTalkmeaning() {
                   <span className="font-sans text-xs font-light uppercase tracking-[0.25em]">Email</span>
                   <span className={"min-w-0 \x62reak-words font-sans text-xl font-normal tracking-tight sm:text-4xl"}>manyajay16@gmail.com</span>
                 </span>
-                <span className={"font-sans text-xl font-normal transition-transform \x67roup-hover:\x74ranslate-x-1 sm:text-2xl"} aria-hidden="true">↗</span>
+                <svg className="contact-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" /></svg>
               </a>
             </li>
             <li className={"\x62order-t \x62order-ink \x66irst:\x62order-t-2 \x6cast:\x62order-b-2"}>
@@ -821,7 +844,7 @@ function ImportedSectionLetSTalkmeaning() {
                   <span className="font-sans text-xs font-light uppercase tracking-[0.25em]">Instagram</span>
                   <span className={"min-w-0 \x62reak-words font-sans text-xl font-normal tracking-tight sm:text-4xl"}>@manyajay_</span>
                 </span>
-                <span className={"font-sans text-xl font-normal transition-transform \x67roup-hover:\x74ranslate-x-1 sm:text-2xl"} aria-hidden="true">↗</span>
+                <svg className="contact-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" /></svg>
               </a>
             </li>
             <li className={"\x62order-t \x62order-ink \x66irst:\x62order-t-2 \x6cast:\x62order-b-2"}>
@@ -830,7 +853,7 @@ function ImportedSectionLetSTalkmeaning() {
                   <span className="font-sans text-xs font-light uppercase tracking-[0.25em]">Phone</span>
                   <span className={"min-w-0 \x62reak-words font-sans text-xl font-normal tracking-tight sm:text-4xl"}>81227 74309</span>
                 </span>
-                <span className={"font-sans text-xl font-normal transition-transform \x67roup-hover:\x74ranslate-x-1 sm:text-2xl"} aria-hidden="true">↗</span>
+                <svg className="contact-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" /></svg>
               </a>
             </li>
           </ul>
