@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState, type CSSProperties } from "react";
+import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/site.css?raw";
 import openingCSS from "../styles/opening.css?raw";
@@ -145,7 +145,18 @@ function PortfolioOpening({ onEntered }: { onEntered: () => void }) {
 }
 
 function MovingWords({ text }: { text: string }) {
-  return <>{text.split(" ").map((word, index) => <span className="motion-word" key={`${word}-${index}`} style={{ "--word-order": index } as CSSProperties}>{word}{" "}</span>)}</>;
+  const ref = useRef<HTMLSpanElement>(null);
+  const [visible, setVisible] = useState(false);
+  useEffect(() => {
+    const element = ref.current;
+    if (!element) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      setVisible(entry?.isIntersecting ?? false);
+    }, { threshold: 0.15 });
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, []);
+  return <span ref={ref} className={`motion-line${visible ? " is-visible" : ""}`}>{text.split(" ").map((word, index) => <span className="motion-word" key={`${word}-${index}`} style={{ "--word-order": index } as CSSProperties}>{word}{" "}</span>)}</span>;
 }
 
 function ImportedSectionManyaJayabalan() {
