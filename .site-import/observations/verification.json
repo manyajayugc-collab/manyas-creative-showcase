@@ -1,0 +1,134 @@
+[
+  {
+    "layout": "desktop",
+    "control": "INDEX",
+    "status": "passed",
+    "url": "http://localhost:8080/#index"
+  },
+  {
+    "layout": "desktop",
+    "control": "WORK",
+    "status": "passed",
+    "url": "http://localhost:8080/#work"
+  },
+  {
+    "layout": "desktop",
+    "control": "ABOUT",
+    "status": "passed",
+    "url": "http://localhost:8080/#about"
+  },
+  {
+    "layout": "desktop",
+    "control": "APPROACH",
+    "status": "passed",
+    "url": "http://localhost:8080/#approach"
+  },
+  {
+    "layout": "desktop",
+    "control": "CONTACT",
+    "status": "passed",
+    "url": "http://localhost:8080/#contact"
+  },
+  {
+    "layout": "desktop",
+    "control": "CULTURAL CURRENCY",
+    "status": "passed",
+    "url": "http://localhost:8080/#matieres-fecales"
+  },
+  {
+    "layout": "desktop",
+    "control": "PERCEIVED CONTROL",
+    "status": "passed",
+    "url": "http://localhost:8080/#aesop"
+  },
+  {
+    "layout": "desktop",
+    "control": "CHROMA INTELLIGENCE",
+    "status": "passed",
+    "url": "http://localhost:8080/#concept"
+  },
+  {
+    "layout": "desktop",
+    "control": "ANTI-FASHION",
+    "status": "passed",
+    "url": "http://localhost:8080/#anti-fashion"
+  },
+  {
+    "layout": "desktop",
+    "control": "TIMELESSNESS",
+    "status": "passed",
+    "url": "http://localhost:8080/#dom-perignon"
+  },
+  {
+    "layout": "desktop",
+    "control": "ATTENTION ECONOMY",
+    "status": "passed",
+    "url": "http://localhost:8080/#erd"
+  },
+  {
+    "layout": "phone",
+    "control": "INDEX",
+    "status": "passed",
+    "url": "http://localhost:8080/#index"
+  },
+  {
+    "layout": "phone",
+    "control": "WORK",
+    "status": "passed",
+    "url": "http://localhost:8080/#work"
+  },
+  {
+    "layout": "phone",
+    "control": "ABOUT",
+    "status": "passed",
+    "url": "http://localhost:8080/#about"
+  },
+  {
+    "layout": "phone",
+    "control": "APPROACH",
+    "status": "passed",
+    "url": "http://localhost:8080/#approach"
+  },
+  {
+    "layout": "phone",
+    "control": "CONTACT",
+    "status": "passed",
+    "url": "http://localhost:8080/#contact"
+  },
+  {
+    "layout": "phone",
+    "control": "CULTURAL CURRENCY",
+    "status": "passed",
+    "url": "http://localhost:8080/#matieres-fecales"
+  },
+  {
+    "layout": "phone",
+    "control": "PERCEIVED CONTROL",
+    "status": "passed",
+    "url": "http://localhost:8080/#aesop"
+  },
+  {
+    "layout": "phone",
+    "control": "CHROMA INTELLIGENCE",
+    "status": "passed",
+    "url": "http://localhost:8080/#concept"
+  },
+  {
+    "layout": "phone",
+    "control": "ANTI-FASHION",
+    "status": "passed",
+    "url": "http://localhost:8080/#anti-fashion"
+  },
+  {
+    "layout": "phone",
+    "control": "TIMELESSNESS",
+    "status": "passed",
+    "url": "http://localhost:8080/#dom-perignon"
+  },
+  {
+    "layout": "phone",
+    "control": "ATTENTION ECONOMY",
+    "status": "passed",
+    "url": "http://localhost:8080/#erd"
+  }
+]

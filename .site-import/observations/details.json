@@ -1,0 +1,1502 @@
+[
+  {
+    "site": "source",
+    "viewport": "desktop",
+    "trigger": "CULTURAL CURRENCY",
+    "expected": "#matieres-fecales",
+    "observed": "https://manyas-creative-portfolio.lovable.app/#matieres-fecales",
+    "status": "passed",
+    "scroll": 2763
+  },
+  {
+    "site": "source",
+    "viewport": "desktop",
+    "trigger": "PERCEIVED CONTROL",
+    "expected": "#aesop",
+    "observed": "https://manyas-creative-portfolio.lovable.app/#aesop",
+    "status": "passed",
+    "scroll": 5146
+  },
+  {
+    "site": "source",
+    "viewport": "desktop",
+    "trigger": "CHROMA INTELLIGENCE",
+    "expected": "#concept",
+    "observed": "https://manyas-creative-portfolio.lovable.app/#concept",
+    "status": "passed",
+    "scroll": 7362
+  },
+  {
+    "site": "source",
+    "viewport": "desktop",
+    "trigger": "ANTI-FASHION",
+    "expected": "#anti-fashion",
+    "observed": "https://manyas-creative-portfolio.lovable.app/#anti-fashion",
+    "status": "passed",
+    "scroll": 8842
+  },
+  {
+    "site": "source",
+    "viewport": "desktop",
+    "trigger": "TIMELESSNESS",
+    "expected": "#dom-perignon",
+    "observed": "https://manyas-creative-portfolio.lovable.app/#dom-perignon",
+    "status": "passed",
+    "scroll": 11261
+  },
+  {
+    "site": "source",
+    "viewport": "desktop",
+    "trigger": "ATTENTION ECONOMY",
+    "expected": "#erd",
+    "observed": "https://manyas-creative-portfolio.lovable.app/#erd",
+    "status": "passed",
+    "scroll": 13576
+  },
+  {
+    "site": "source",
+    "viewport": "desktop",
+    "trigger": "ABOUT",
+    "expected": "#about",
+    "observed": "https://manyas-creative-portfolio.lovable.app/#about",
+    "status": "passed",
+    "scroll": 1800
+  },
+  {
+    "site": "source",
+    "viewport": "desktop",
+    "section": "index",
+    "data": {
+      "text": "CULTURAL CURRENCY\nPERCEIVED CONTROL\nCHROMA INTELLIGENCE\nANTI-FASHION\nTIMELESSNESS\nATTENTION ECONOMY\nMANYA\nJAYABALAN\n\nBRAND STRATEGY PORTFOLIO\n\nSCROLL TO EXPLORE \u2193",
+      "top": 0,
+      "height": 1800,
+      "images": [
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/4bfadc698956f599.jpg",
+          "loaded": true
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-desktop-index.png"
+  },
+  {
+    "site": "source",
+    "viewport": "desktop",
+    "section": "about",
+    "data": {
+      "text": "\u00a7 ABOUT\n\nBrands sell objects.\nPeople buy meaning.\n\nI\u2019m Manya Jayabalan. I\u2019m interested in how brands shape identity, influence perception and create meaning through the products they sell.\n\nMy work explores the intersection of consumer psychology, culture and brand strategy \u2014 from the desire to belong or stand apart, to the stories that make certain objects feel valuable.",
+      "top": 1800,
+      "height": 648,
+      "images": [],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0.108774, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-desktop-about.png"
+  },
+  {
+    "site": "source",
+    "viewport": "desktop",
+    "section": "work",
+    "data": {
+      "text": "IDENTITY ARCHIVE\nSTUDY \u2116 01\nSOCIAL IDENTITY, REPRESENTATION AND BELONGING\n\nCULTURAL RELEVANCE AS A LUXURY STRATEGY\n\nMati\u00e8res F\u00e9cales\n\nWhat happens when a luxury label sells a point of view on the world, not just clothes?\n\nPSYCHOLOGICAL LENS \u2014 SOCIAL IDENTITY, REPRESENTATION AND BELONGING\n\n01\n\nUses cultural relevance as a key positioning strategy, releasing collections that reflect the social and political climate around them.\n\n02\n\nIts The 1% and The 99% collections connect with conversations around extreme wealth, growing class divisions and the struggles of ordinary people.\n\n03\n\nBy translating social tensions into fashion, the brand can make people feel seen, understood and represented.\n\n04\n\nIt challenges the exclusivity traditionally associated with luxury, giving people who feel disconnected from the industry a sense of belonging.\n\n05\n\nConsumers are not only buying clothes, but buying into a perspective that reflects their own frustrations or values.\n\nMY INTERPRETATION\n\nCultural frustration can become a way for a brand to build identity and emotional connection.\n\nIMAGERY: MATI\u00c8RES F\u00c9CALES. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.\n\nSTUDY \u2116 02\nILLUSION OF CONTROL AND PERCEIVED COMPETENCE\n\nTHE LUXURY OF KNOWING\n\nAesop\n\nPSYCHOLOGICAL LENS \u2014 ILLUSION OF CONTROL AND PERCEIVED COMPETENCE\n\n01\n\nThesis \u2014 Aesop intellectualises consumption. Buying feels like an informed choice, and that feeling can read as luxury.\n\n02\n\nMechanism \u2014 Ingredient lists, literary references, considered product language and distinctive store architecture reduce uncertainty when choosing.\n\n03\n\nConcept \u2014 Illusion of control: the feeling that you understand the choice and are making it on your own terms.\n\n04\n\nWhy it works \u2014 Buyers can feel informed rather than persuaded.\n\n05\n\nOpportunity \u2014 Invite customers deeper into the brand's thinking so their sense of control feels earned.\n\n06\n\nTension \u2014 As the brand grows, it must protect the specificity and credibility that make its world distinctive.\n\nMY INTERPRETATION\n\n\u201cA brand can make the act of choosing feel like a reflection of the consumer's knowledge and taste.\u201d\n\nIMAGERY: AESOP. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.\n\nSTUDY \u2116 03\nNEED FOR UNIQUENESS, RITUAL AND EFFORT JUSTIFICATION\n\nORIGINAL BRAND CONCEPT \u2014 AN ADAPTIVE CONCEALER\n\nChroma Intelligence\n\nWHAT IF THE THING PEOPLE ARE ASKED TO HIDE BECAME THE STARTING POINT OF LUXURY?\n\nPSYCHOLOGICAL LENS \u2014 NEED FOR UNIQUENESS, RITUAL AND EFFORT JUSTIFICATION\n\n01\n\nConcept \u2014 A colour-adapting concealer for people with hyperpigmentation, built around turning skincare into an intentional ritual.\n\n02\n\nCustomer \u2014 People often underserved by shade ranges, or made to feel their skin needs to be hidden.\n\n03\n\nProduct idea \u2014 Adapts to the customer's skin tone, with treatment ingredients intended to support skin over time. A concept, not a proven product claim.\n\n04\n\nDistribution \u2014 In-store only. The effort of visiting becomes part of the ritual.\n\n05\n\nExperience \u2014 An AI-assisted skin scan informs a personalised recommendation, making the customer an active participant. Not a medical diagnosis.\n\n06\n\nMission \u2014 Normalise skin differences by making them the starting point for a premium experience.\n\n07\n\nPsychology \u2014 Need for uniqueness explains the appeal of customisation; ritual and effort justification help explain how participation may increase perceived value.\n\nMY INTERPRETATION\n\nThe brand reframes a problem people are often asked to conceal as the starting point for a personalised, considered experience.\n\nSTUDY \u2116 04\nOPTIMAL DISTINCTIVENESS\n\nANTI-FASHION\n\nBelonging Through Rebellion\n\nRICK OWENS \u00b7 COMME DES GAR\u00c7ONS \u00b7 MAISON MARGIELA \u00b7 JUNYA WATANABE\n\nPSYCHOLOGICAL LENS \u2014 OPTIMAL DISTINCTIVENESS \u2014 TO FEEL DIFFERENT WHILE STILL BELONGING\n\n01\n\nThese brands build worlds around rejecting conventional beauty standards, social expectations and traditional ideas of fashion.\n\n02\n\nRather than simply selling clothes, they create shared identities for people who feel disconnected from mainstream culture.\n\n03\n\nUnconventional designs let individuals express difference while finding belonging among people with similar values.\n\n04\n\nA psychological contradiction: wanting to be different while still wanting to belong.\n\n05\n\nTheir aesthetics become recognisable signs of shared values, making the brand part of the consumer's identity.\n\nMY INTERPRETATION\n\n\u201cThe desire to be different can itself become the foundation of a community.\u201d\n\nVISUAL ESSAY \u2014 SCROLL SIDEWAYS \u2192\n\nFIG. 01\nFIG. 02\nFIG. 03\nFIG. 04\nFIG. 05\nFIG. 06\nFIG. 07\n\nIMAGERY: RICK OWENS \u00b7 COMME DES GAR\u00c7ONS \u00b7 MAISON MARGIELA \u00b7 JUNYA WATANABE. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.\n\nSTUDY \u2116 05\nPERCEIVED VALUE, SCARCITY AND THE MEANING ATTACHED TO TIME\n\nTHE PHILOSOPHY OF TIME AS THE ULTIMATE LUXURY\n\nDom P\u00e9rignon\n\nHow do you put a price on something no one can buy back?\n\nPSYCHOLOGICAL LENS \u2014 PERCEIVED VALUE, SCARCITY AND THE MEANING ATTACHED TO TIME\n\n01\n\nDom P\u00e9rignon builds its luxury positioning around the idea that good things take time.\n\n02\n\nVintage champagne reflects patience, craftsmanship and ageing, turning time into a symbol of exclusivity.\n\n03\n\nTime is a non-renewable resource: it cannot be bought back or recreated.\n\n04\n\nYears of ageing and refinement give consumers a story to attach to the product.\n\n05\n\nTime becomes part of perceived value and supports premium positioning.\n\nMY INTERPRETATION\n\nLuxury can be created by assigning value to something intangible, like time.\n\nIMAGERY: DOM P\u00c9RIGNON. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.\n\nSTUDY \u2116 06\nATTENTION, EXPECTATION VIOLATION AND GROUP IDENTITY\n\nSHOCK VALUE IN THE ATTENTION ECONOMY\n\nEnfants Riches D\u00e9prim\u00e9s\n\nPSYCHOLOGICAL LENS \u2014 ATTENTION, EXPECTATION VIOLATION AND GROUP IDENTITY\n\n01\n\nUses shock, controversy and provocative imagery to stand out in an overcrowded media landscape.\n\n02\n\nMarilyn Manson's appearance at its Fall/Winter 2026 show on International Women's Day created a provocative contrast and sparked discussion.\n\n03\n\nUnexpected choices challenge expectations and can make people talk about and share the brand.\n\n04\n\nShock can create initial attention, but a consistent rebellious identity gives people a reason to stay interested.\n\n05\n\nConsumers who relate to the worldview may become emotionally invested, creating a cult-like following.\n\nMY INTERPRETATION\n\nShock can get attention, but a recognisable identity is what can turn attention into loyalty.\n\n\u2691 TO VERIFY BEFORE PUBLISHING: EXACT SHOW DETAILS AND CONTEXT. ALLEGATIONS ABOUT ANY INDIVIDUAL ARE NOT PRESENTED HERE AS ESTABLISHED FACT, AND CONTROVERSY DOES NOT AUTOMATICALLY CREATE POSITIVE BRAND VALUE.\n\nIMAGERY: ENFANTS RICHES D\u00c9PRIM\u00c9S. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 2448,
+      "height": 13274,
+      "images": [
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/9db40980194338b5.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/70a77482c4d9b59e.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/f52b5e2d669da443.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/f34bc60b581e93e2.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/ad92e39db7e1e708.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/03f3787e98bcec53.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/ba0ef60121cfd0d3.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/6e42b5605f23d7e2.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/68d18b1fd08dfbd3.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/a13266a8eb10f736.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/efefea985249636b.jpg",
+          "loaded": true
+        },
+        {
+          "src": "",
+          "loaded": false
+        },
+        {
+          "src": "",
+          "loaded": false
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/39afbb6767c83f5a.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/6894750dfe819a97.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/83c7704dd763555b.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/f997c3a7459a40de.jpg",
+          "loaded": true
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0.147933, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-desktop-work.png"
+  },
+  {
+    "site": "source",
+    "viewport": "desktop",
+    "section": "matieres-fecales",
+    "data": {
+      "text": "STUDY \u2116 01\nSOCIAL IDENTITY, REPRESENTATION AND BELONGING\n\nCULTURAL RELEVANCE AS A LUXURY STRATEGY\n\nMati\u00e8res F\u00e9cales\n\nWhat happens when a luxury label sells a point of view on the world, not just clothes?\n\nPSYCHOLOGICAL LENS \u2014 SOCIAL IDENTITY, REPRESENTATION AND BELONGING\n\n01\n\nUses cultural relevance as a key positioning strategy, releasing collections that reflect the social and political climate around them.\n\n02\n\nIts The 1% and The 99% collections connect with conversations around extreme wealth, growing class divisions and the struggles of ordinary people.\n\n03\n\nBy translating social tensions into fashion, the brand can make people feel seen, understood and represented.\n\n04\n\nIt challenges the exclusivity traditionally associated with luxury, giving people who feel disconnected from the industry a sense of belonging.\n\n05\n\nConsumers are not only buying clothes, but buying into a perspective that reflects their own frustrations or values.\n\nMY INTERPRETATION\n\nCultural frustration can become a way for a brand to build identity and emotional connection.\n\nIMAGERY: MATI\u00c8RES F\u00c9CALES. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 2763,
+      "height": 2383,
+      "images": [
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/9db40980194338b5.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/70a77482c4d9b59e.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/f52b5e2d669da443.jpg",
+          "loaded": true
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0.166969, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-desktop-matieres-fecales.png"
+  },
+  {
+    "site": "source",
+    "viewport": "desktop",
+    "section": "aesop",
+    "data": {
+      "text": "STUDY \u2116 02\nILLUSION OF CONTROL AND PERCEIVED COMPETENCE\n\nTHE LUXURY OF KNOWING\n\nAesop\n\nPSYCHOLOGICAL LENS \u2014 ILLUSION OF CONTROL AND PERCEIVED COMPETENCE\n\n01\n\nThesis \u2014 Aesop intellectualises consumption. Buying feels like an informed choice, and that feeling can read as luxury.\n\n02\n\nMechanism \u2014 Ingredient lists, literary references, considered product language and distinctive store architecture reduce uncertainty when choosing.\n\n03\n\nConcept \u2014 Illusion of control: the feeling that you understand the choice and are making it on your own terms.\n\n04\n\nWhy it works \u2014 Buyers can feel informed rather than persuaded.\n\n05\n\nOpportunity \u2014 Invite customers deeper into the brand's thinking so their sense of control feels earned.\n\n06\n\nTension \u2014 As the brand grows, it must protect the specificity and credibility that make its world distinctive.\n\nMY INTERPRETATION\n\n\u201cA brand can make the act of choosing feel like a reflection of the consumer's knowledge and taste.\u201d\n\nIMAGERY: AESOP. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 5146,
+      "height": 2217,
+      "images": [
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/f34bc60b581e93e2.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/ad92e39db7e1e708.jpg",
+          "loaded": true
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0.310974, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-desktop-aesop.png"
+  },
+  {
+    "site": "source",
+    "viewport": "desktop",
+    "section": "concept",
+    "data": {
+      "text": "STUDY \u2116 03\nNEED FOR UNIQUENESS, RITUAL AND EFFORT JUSTIFICATION\n\nORIGINAL BRAND CONCEPT \u2014 AN ADAPTIVE CONCEALER\n\nChroma Intelligence\n\nWHAT IF THE THING PEOPLE ARE ASKED TO HIDE BECAME THE STARTING POINT OF LUXURY?\n\nPSYCHOLOGICAL LENS \u2014 NEED FOR UNIQUENESS, RITUAL AND EFFORT JUSTIFICATION\n\n01\n\nConcept \u2014 A colour-adapting concealer for people with hyperpigmentation, built around turning skincare into an intentional ritual.\n\n02\n\nCustomer \u2014 People often underserved by shade ranges, or made to feel their skin needs to be hidden.\n\n03\n\nProduct idea \u2014 Adapts to the customer's skin tone, with treatment ingredients intended to support skin over time. A concept, not a proven product claim.\n\n04\n\nDistribution \u2014 In-store only. The effort of visiting becomes part of the ritual.\n\n05\n\nExperience \u2014 An AI-assisted skin scan informs a personalised recommendation, making the customer an active participant. Not a medical diagnosis.\n\n06\n\nMission \u2014 Normalise skin differences by making them the starting point for a premium experience.\n\n07\n\nPsychology \u2014 Need for uniqueness explains the appeal of customisation; ritual and effort justification help explain how participation may increase perceived value.\n\nMY INTERPRETATION\n\nThe brand reframes a problem people are often asked to conceal as the starting point for a personalised, considered experience.",
+      "top": 7362,
+      "height": 1479,
+      "images": [],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0.444888, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-desktop-concept.png"
+  },
+  {
+    "site": "source",
+    "viewport": "desktop",
+    "section": "anti-fashion",
+    "data": {
+      "text": "STUDY \u2116 04\nOPTIMAL DISTINCTIVENESS\n\nANTI-FASHION\n\nBelonging Through Rebellion\n\nRICK OWENS \u00b7 COMME DES GAR\u00c7ONS \u00b7 MAISON MARGIELA \u00b7 JUNYA WATANABE\n\nPSYCHOLOGICAL LENS \u2014 OPTIMAL DISTINCTIVENESS \u2014 TO FEEL DIFFERENT WHILE STILL BELONGING\n\n01\n\nThese brands build worlds around rejecting conventional beauty standards, social expectations and traditional ideas of fashion.\n\n02\n\nRather than simply selling clothes, they create shared identities for people who feel disconnected from mainstream culture.\n\n03\n\nUnconventional designs let individuals express difference while finding belonging among people with similar values.\n\n04\n\nA psychological contradiction: wanting to be different while still wanting to belong.\n\n05\n\nTheir aesthetics become recognisable signs of shared values, making the brand part of the consumer's identity.\n\nMY INTERPRETATION\n\n\u201cThe desire to be different can itself become the foundation of a community.\u201d\n\nVISUAL ESSAY \u2014 SCROLL SIDEWAYS \u2192\n\nFIG. 01\nFIG. 02\nFIG. 03\nFIG. 04\nFIG. 05\nFIG. 06\nFIG. 07\n\nIMAGERY: RICK OWENS \u00b7 COMME DES GAR\u00c7ONS \u00b7 MAISON MARGIELA \u00b7 JUNYA WATANABE. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 8842,
+      "height": 2419,
+      "images": [
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/03f3787e98bcec53.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/ba0ef60121cfd0d3.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/6e42b5605f23d7e2.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/68d18b1fd08dfbd3.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/a13266a8eb10f736.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/efefea985249636b.jpg",
+          "loaded": true
+        },
+        {
+          "src": "",
+          "loaded": false
+        },
+        {
+          "src": "",
+          "loaded": false
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0.534324, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-desktop-anti-fashion.png"
+  },
+  {
+    "site": "source",
+    "viewport": "desktop",
+    "section": "dom-perignon",
+    "data": {
+      "text": "STUDY \u2116 05\nPERCEIVED VALUE, SCARCITY AND THE MEANING ATTACHED TO TIME\n\nTHE PHILOSOPHY OF TIME AS THE ULTIMATE LUXURY\n\nDom P\u00e9rignon\n\nHow do you put a price on something no one can buy back?\n\nPSYCHOLOGICAL LENS \u2014 PERCEIVED VALUE, SCARCITY AND THE MEANING ATTACHED TO TIME\n\n01\n\nDom P\u00e9rignon builds its luxury positioning around the idea that good things take time.\n\n02\n\nVintage champagne reflects patience, craftsmanship and ageing, turning time into a symbol of exclusivity.\n\n03\n\nTime is a non-renewable resource: it cannot be bought back or recreated.\n\n04\n\nYears of ageing and refinement give consumers a story to attach to the product.\n\n05\n\nTime becomes part of perceived value and supports premium positioning.\n\nMY INTERPRETATION\n\nLuxury can be created by assigning value to something intangible, like time.\n\nIMAGERY: DOM P\u00c9RIGNON. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 11260,
+      "height": 2315,
+      "images": [
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/39afbb6767c83f5a.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/6894750dfe819a97.jpg",
+          "loaded": true
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0.680445, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-desktop-dom-perignon.png"
+  },
+  {
+    "site": "source",
+    "viewport": "desktop",
+    "section": "erd",
+    "data": {
+      "text": "STUDY \u2116 06\nATTENTION, EXPECTATION VIOLATION AND GROUP IDENTITY\n\nSHOCK VALUE IN THE ATTENTION ECONOMY\n\nEnfants Riches D\u00e9prim\u00e9s\n\nPSYCHOLOGICAL LENS \u2014 ATTENTION, EXPECTATION VIOLATION AND GROUP IDENTITY\n\n01\n\nUses shock, controversy and provocative imagery to stand out in an overcrowded media landscape.\n\n02\n\nMarilyn Manson's appearance at its Fall/Winter 2026 show on International Women's Day created a provocative contrast and sparked discussion.\n\n03\n\nUnexpected choices challenge expectations and can make people talk about and share the brand.\n\n04\n\nShock can create initial attention, but a consistent rebellious identity gives people a reason to stay interested.\n\n05\n\nConsumers who relate to the worldview may become emotionally invested, creating a cult-like following.\n\nMY INTERPRETATION\n\nShock can get attention, but a recognisable identity is what can turn attention into loyalty.\n\n\u2691 TO VERIFY BEFORE PUBLISHING: EXACT SHOW DETAILS AND CONTEXT. ALLEGATIONS ABOUT ANY INDIVIDUAL ARE NOT PRESENTED HERE AS ESTABLISHED FACT, AND CONTROVERSY DOES NOT AUTOMATICALLY CREATE POSITIVE BRAND VALUE.\n\nIMAGERY: ENFANTS RICHES D\u00c9PRIM\u00c9S. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 13576,
+      "height": 2146,
+      "images": [
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/83c7704dd763555b.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/f997c3a7459a40de.jpg",
+          "loaded": true
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0.820401, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-desktop-erd.png"
+  },
+  {
+    "site": "source",
+    "viewport": "desktop",
+    "section": "approach",
+    "data": {
+      "text": "\u00a7 APPROACH\n\nPsychology \u00d7 culture \u00d7 strategy.\nI\nASK\n\nStart with a question: why do people choose, desire or identify with something?\n\nII\nLOOK CLOSER\n\nStudy the psychological and cultural forces behind that behaviour \u2014 identity, belonging, status, uncertainty.\n\nIII\nTRANSLATE\n\nTurn the observation into a brand strategy or positioning opportunity. Interpretations, not proven findings.",
+      "top": 15722,
+      "height": 826,
+      "images": [],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0.950085, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-desktop-approach.png"
+  },
+  {
+    "site": "source",
+    "viewport": "desktop",
+    "section": "contact",
+    "data": {
+      "text": "\u00a7 CONTACT\nCORRESPONDENCE\nLET\u2019S TALK\nMEANING.\n\nManya Jayabalan\n\nBRAND STRATEGY \u00b7 CONSUMER PSYCHOLOGY \u00b7 CULTURE\n\nEMAIL\nmanyajay16@gmail.com\n\u2197\nINSTAGRAM\n@manyajay_\n\u2197\nPHONE\n81227 74309\n\u2197\n\u00a9 2026 MANYA JAYABALAN\nBRAND IMAGERY BELONGS TO ITS RESPECTIVE OWNERS.\nBACK TO INDEX \u2191",
+      "top": 16548,
+      "height": 1800,
+      "images": [],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(1, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-desktop-contact.png"
+  },
+  {
+    "site": "source",
+    "viewport": "phone",
+    "trigger": "CULTURAL CURRENCY",
+    "expected": "#matieres-fecales",
+    "observed": "https://manyas-creative-portfolio.lovable.app/#matieres-fecales",
+    "status": "passed",
+    "scroll": 1460
+  },
+  {
+    "site": "source",
+    "viewport": "phone",
+    "trigger": "PERCEIVED CONTROL",
+    "expected": "#aesop",
+    "observed": "https://manyas-creative-portfolio.lovable.app/#aesop",
+    "status": "passed",
+    "scroll": 3822
+  },
+  {
+    "site": "source",
+    "viewport": "phone",
+    "trigger": "CHROMA INTELLIGENCE",
+    "expected": "#concept",
+    "observed": "https://manyas-creative-portfolio.lovable.app/#concept",
+    "status": "passed",
+    "scroll": 6105
+  },
+  {
+    "site": "source",
+    "viewport": "phone",
+    "trigger": "ANTI-FASHION",
+    "expected": "#anti-fashion",
+    "observed": "https://manyas-creative-portfolio.lovable.app/#anti-fashion",
+    "status": "passed",
+    "scroll": 7984
+  },
+  {
+    "site": "source",
+    "viewport": "phone",
+    "trigger": "TIMELESSNESS",
+    "expected": "#dom-perignon",
+    "observed": "https://manyas-creative-portfolio.lovable.app/#dom-perignon",
+    "status": "passed",
+    "scroll": 10586
+  },
+  {
+    "site": "source",
+    "viewport": "phone",
+    "trigger": "ATTENTION ECONOMY",
+    "expected": "#erd",
+    "observed": "https://manyas-creative-portfolio.lovable.app/#erd",
+    "status": "passed",
+    "scroll": 12758
+  },
+  {
+    "site": "source",
+    "viewport": "phone",
+    "trigger": "ABOUT",
+    "expected": "#about",
+    "observed": "https://manyas-creative-portfolio.lovable.app/#about",
+    "status": "passed",
+    "scroll": 594
+  },
+  {
+    "site": "source",
+    "viewport": "phone",
+    "section": "index",
+    "data": {
+      "text": "CULTURAL CURRENCY\nPERCEIVED CONTROL\nCHROMA INTELLIGENCE\nANTI-FASHION\nTIMELESSNESS\nATTENTION ECONOMY\nMANYA\nJAYABALAN\n\nBRAND STRATEGY PORTFOLIO\n\nSCROLL TO EXPLORE \u2193",
+      "top": 0,
+      "height": 594,
+      "images": [
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/4bfadc698956f599.jpg",
+          "loaded": true
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-phone-index.png"
+  },
+  {
+    "site": "source",
+    "viewport": "phone",
+    "section": "about",
+    "data": {
+      "text": "\u00a7 ABOUT\n\nBrands sell objects.\nPeople buy meaning.\n\nI\u2019m Manya Jayabalan. I\u2019m interested in how brands shape identity, influence perception and create meaning through the products they sell.\n\nMy work explores the intersection of consumer psychology, culture and brand strategy \u2014 from the desire to belong or stand apart, to the stories that make certain objects feel valuable.",
+      "top": 594,
+      "height": 660,
+      "images": [],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0.0357918, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-phone-about.png"
+  },
+  {
+    "site": "source",
+    "viewport": "phone",
+    "section": "work",
+    "data": {
+      "text": "IDENTITY ARCHIVE\nSTUDY \u2116 01\nSOCIAL IDENTITY, REPRESENTATION AND BELONGING\n\nCULTURAL RELEVANCE AS A LUXURY STRATEGY\n\nMati\u00e8res F\u00e9cales\n\nWhat happens when a luxury label sells a point of view on the world, not just clothes?\n\nPSYCHOLOGICAL LENS \u2014 SOCIAL IDENTITY, REPRESENTATION AND BELONGING\n\n01\n\nUses cultural relevance as a key positioning strategy, releasing collections that reflect the social and political climate around them.\n\n02\n\nIts The 1% and The 99% collections connect with conversations around extreme wealth, growing class divisions and the struggles of ordinary people.\n\n03\n\nBy translating social tensions into fashion, the brand can make people feel seen, understood and represented.\n\n04\n\nIt challenges the exclusivity traditionally associated with luxury, giving people who feel disconnected from the industry a sense of belonging.\n\n05\n\nConsumers are not only buying clothes, but buying into a perspective that reflects their own frustrations or values.\n\nMY INTERPRETATION\n\nCultural frustration can become a way for a brand to build identity and emotional connection.\n\nIMAGERY: MATI\u00c8RES F\u00c9CALES. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.\n\nSTUDY \u2116 02\nILLUSION OF CONTROL AND PERCEIVED COMPETENCE\n\nTHE LUXURY OF KNOWING\n\nAesop\n\nPSYCHOLOGICAL LENS \u2014 ILLUSION OF CONTROL AND PERCEIVED COMPETENCE\n\n01\n\nThesis \u2014 Aesop intellectualises consumption. Buying feels like an informed choice, and that feeling can read as luxury.\n\n02\n\nMechanism \u2014 Ingredient lists, literary references, considered product language and distinctive store architecture reduce uncertainty when choosing.\n\n03\n\nConcept \u2014 Illusion of control: the feeling that you understand the choice and are making it on your own terms.\n\n04\n\nWhy it works \u2014 Buyers can feel informed rather than persuaded.\n\n05\n\nOpportunity \u2014 Invite customers deeper into the brand's thinking so their sense of control feels earned.\n\n06\n\nTension \u2014 As the brand grows, it must protect the specificity and credibility that make its world distinctive.\n\nMY INTERPRETATION\n\n\u201cA brand can make the act of choosing feel like a reflection of the consumer's knowledge and taste.\u201d\n\nIMAGERY: AESOP. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.\n\nSTUDY \u2116 03\nNEED FOR UNIQUENESS, RITUAL AND EFFORT JUSTIFICATION\n\nORIGINAL BRAND CONCEPT \u2014 AN ADAPTIVE CONCEALER\n\nChroma Intelligence\n\nWHAT IF THE THING PEOPLE ARE ASKED TO HIDE BECAME THE STARTING POINT OF LUXURY?\n\nPSYCHOLOGICAL LENS \u2014 NEED FOR UNIQUENESS, RITUAL AND EFFORT JUSTIFICATION\n\n01\n\nConcept \u2014 A colour-adapting concealer for people with hyperpigmentation, built around turning skincare into an intentional ritual.\n\n02\n\nCustomer \u2014 People often underserved by shade ranges, or made to feel their skin needs to be hidden.\n\n03\n\nProduct idea \u2014 Adapts to the customer's skin tone, with treatment ingredients intended to support skin over time. A concept, not a proven product claim.\n\n04\n\nDistribution \u2014 In-store only. The effort of visiting becomes part of the ritual.\n\n05\n\nExperience \u2014 An AI-assisted skin scan informs a personalised recommendation, making the customer an active participant. Not a medical diagnosis.\n\n06\n\nMission \u2014 Normalise skin differences by making them the starting point for a premium experience.\n\n07\n\nPsychology \u2014 Need for uniqueness explains the appeal of customisation; ritual and effort justification help explain how participation may increase perceived value.\n\nMY INTERPRETATION\n\nThe brand reframes a problem people are often asked to conceal as the starting point for a personalised, considered experience.\n\nSTUDY \u2116 04\nOPTIMAL DISTINCTIVENESS\n\nANTI-FASHION\n\nBelonging Through Rebellion\n\nRICK OWENS \u00b7 COMME DES GAR\u00c7ONS \u00b7 MAISON MARGIELA \u00b7 JUNYA WATANABE\n\nPSYCHOLOGICAL LENS \u2014 OPTIMAL DISTINCTIVENESS \u2014 TO FEEL DIFFERENT WHILE STILL BELONGING\n\n01\n\nThese brands build worlds around rejecting conventional beauty standards, social expectations and traditional ideas of fashion.\n\n02\n\nRather than simply selling clothes, they create shared identities for people who feel disconnected from mainstream culture.\n\n03\n\nUnconventional designs let individuals express difference while finding belonging among people with similar values.\n\n04\n\nA psychological contradiction: wanting to be different while still wanting to belong.\n\n05\n\nTheir aesthetics become recognisable signs of shared values, making the brand part of the consumer's identity.\n\nMY INTERPRETATION\n\n\u201cThe desire to be different can itself become the foundation of a community.\u201d\n\nVISUAL ESSAY \u2014 SCROLL SIDEWAYS \u2192\n\nFIG. 01\nFIG. 02\nFIG. 03\nFIG. 04\nFIG. 05\nFIG. 06\nFIG. 07\n\nIMAGERY: RICK OWENS \u00b7 COMME DES GAR\u00c7ONS \u00b7 MAISON MARGIELA \u00b7 JUNYA WATANABE. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.\n\nSTUDY \u2116 05\nPERCEIVED VALUE, SCARCITY AND THE MEANING ATTACHED TO TIME\n\nTHE PHILOSOPHY OF TIME AS THE ULTIMATE LUXURY\n\nDom P\u00e9rignon\n\nHow do you put a price on something no one can buy back?\n\nPSYCHOLOGICAL LENS \u2014 PERCEIVED VALUE, SCARCITY AND THE MEANING ATTACHED TO TIME\n\n01\n\nDom P\u00e9rignon builds its luxury positioning around the idea that good things take time.\n\n02\n\nVintage champagne reflects patience, craftsmanship and ageing, turning time into a symbol of exclusivity.\n\n03\n\nTime is a non-renewable resource: it cannot be bought back or recreated.\n\n04\n\nYears of ageing and refinement give consumers a story to attach to the product.\n\n05\n\nTime becomes part of perceived value and supports premium positioning.\n\nMY INTERPRETATION\n\nLuxury can be created by assigning value to something intangible, like time.\n\nIMAGERY: DOM P\u00c9RIGNON. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.\n\nSTUDY \u2116 06\nATTENTION, EXPECTATION VIOLATION AND GROUP IDENTITY\n\nSHOCK VALUE IN THE ATTENTION ECONOMY\n\nEnfants Riches D\u00e9prim\u00e9s\n\nPSYCHOLOGICAL LENS \u2014 ATTENTION, EXPECTATION VIOLATION AND GROUP IDENTITY\n\n01\n\nUses shock, controversy and provocative imagery to stand out in an overcrowded media landscape.\n\n02\n\nMarilyn Manson's appearance at its Fall/Winter 2026 show on International Women's Day created a provocative contrast and sparked discussion.\n\n03\n\nUnexpected choices challenge expectations and can make people talk about and share the brand.\n\n04\n\nShock can create initial attention, but a consistent rebellious identity gives people a reason to stay interested.\n\n05\n\nConsumers who relate to the worldview may become emotionally invested, creating a cult-like following.\n\nMY INTERPRETATION\n\nShock can get attention, but a recognisable identity is what can turn attention into loyalty.\n\n\u2691 TO VERIFY BEFORE PUBLISHING: EXACT SHOW DETAILS AND CONTEXT. ALLEGATIONS ABOUT ANY INDIVIDUAL ARE NOT PRESENTED HERE AS ESTABLISHED FACT, AND CONTROVERSY DOES NOT AUTOMATICALLY CREATE POSITIVE BRAND VALUE.\n\nIMAGERY: ENFANTS RICHES D\u00c9PRIM\u00c9S. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 1254,
+      "height": 13858,
+      "images": [
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/9db40980194338b5.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/70a77482c4d9b59e.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/f52b5e2d669da443.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/f34bc60b581e93e2.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/ad92e39db7e1e708.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/03f3787e98bcec53.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/ba0ef60121cfd0d3.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/6e42b5605f23d7e2.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/68d18b1fd08dfbd3.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/a13266a8eb10f736.jpg",
+          "loaded": true
+        },
+        {
+          "src": "",
+          "loaded": false
+        },
+        {
+          "src": "",
+          "loaded": false
+        },
+        {
+          "src": "",
+          "loaded": false
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/39afbb6767c83f5a.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/6894750dfe819a97.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/83c7704dd763555b.jpg",
+          "loaded": true
+        },
+        {
+          "src": "",
+          "loaded": false
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0.0755604, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-phone-work.png"
+  },
+  {
+    "site": "source",
+    "viewport": "phone",
+    "section": "matieres-fecales",
+    "data": {
+      "text": "STUDY \u2116 01\nSOCIAL IDENTITY, REPRESENTATION AND BELONGING\n\nCULTURAL RELEVANCE AS A LUXURY STRATEGY\n\nMati\u00e8res F\u00e9cales\n\nWhat happens when a luxury label sells a point of view on the world, not just clothes?\n\nPSYCHOLOGICAL LENS \u2014 SOCIAL IDENTITY, REPRESENTATION AND BELONGING\n\n01\n\nUses cultural relevance as a key positioning strategy, releasing collections that reflect the social and political climate around them.\n\n02\n\nIts The 1% and The 99% collections connect with conversations around extreme wealth, growing class divisions and the struggles of ordinary people.\n\n03\n\nBy translating social tensions into fashion, the brand can make people feel seen, understood and represented.\n\n04\n\nIt challenges the exclusivity traditionally associated with luxury, giving people who feel disconnected from the industry a sense of belonging.\n\n05\n\nConsumers are not only buying clothes, but buying into a perspective that reflects their own frustrations or values.\n\nMY INTERPRETATION\n\nCultural frustration can become a way for a brand to build identity and emotional connection.\n\nIMAGERY: MATI\u00c8RES F\u00c9CALES. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 1460,
+      "height": 2362,
+      "images": [
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/9db40980194338b5.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/70a77482c4d9b59e.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/f52b5e2d669da443.jpg",
+          "loaded": true
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0.087973, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-phone-matieres-fecales.png"
+  },
+  {
+    "site": "source",
+    "viewport": "phone",
+    "section": "aesop",
+    "data": {
+      "text": "STUDY \u2116 02\nILLUSION OF CONTROL AND PERCEIVED COMPETENCE\n\nTHE LUXURY OF KNOWING\n\nAesop\n\nPSYCHOLOGICAL LENS \u2014 ILLUSION OF CONTROL AND PERCEIVED COMPETENCE\n\n01\n\nThesis \u2014 Aesop intellectualises consumption. Buying feels like an informed choice, and that feeling can read as luxury.\n\n02\n\nMechanism \u2014 Ingredient lists, literary references, considered product language and distinctive store architecture reduce uncertainty when choosing.\n\n03\n\nConcept \u2014 Illusion of control: the feeling that you understand the choice and are making it on your own terms.\n\n04\n\nWhy it works \u2014 Buyers can feel informed rather than persuaded.\n\n05\n\nOpportunity \u2014 Invite customers deeper into the brand's thinking so their sense of control feels earned.\n\n06\n\nTension \u2014 As the brand grows, it must protect the specificity and credibility that make its world distinctive.\n\nMY INTERPRETATION\n\n\u201cA brand can make the act of choosing feel like a reflection of the consumer's knowledge and taste.\u201d\n\nIMAGERY: AESOP. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 3821,
+      "height": 2283,
+      "images": [
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/f34bc60b581e93e2.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/ad92e39db7e1e708.jpg",
+          "loaded": true
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0.230236, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-phone-aesop.png"
+  },
+  {
+    "site": "source",
+    "viewport": "phone",
+    "section": "concept",
+    "data": {
+      "text": "STUDY \u2116 03\nNEED FOR UNIQUENESS, RITUAL AND EFFORT JUSTIFICATION\n\nORIGINAL BRAND CONCEPT \u2014 AN ADAPTIVE CONCEALER\n\nChroma Intelligence\n\nWHAT IF THE THING PEOPLE ARE ASKED TO HIDE BECAME THE STARTING POINT OF LUXURY?\n\nPSYCHOLOGICAL LENS \u2014 NEED FOR UNIQUENESS, RITUAL AND EFFORT JUSTIFICATION\n\n01\n\nConcept \u2014 A colour-adapting concealer for people with hyperpigmentation, built around turning skincare into an intentional ritual.\n\n02\n\nCustomer \u2014 People often underserved by shade ranges, or made to feel their skin needs to be hidden.\n\n03\n\nProduct idea \u2014 Adapts to the customer's skin tone, with treatment ingredients intended to support skin over time. A concept, not a proven product claim.\n\n04\n\nDistribution \u2014 In-store only. The effort of visiting becomes part of the ritual.\n\n05\n\nExperience \u2014 An AI-assisted skin scan informs a personalised recommendation, making the customer an active participant. Not a medical diagnosis.\n\n06\n\nMission \u2014 Normalise skin differences by making them the starting point for a premium experience.\n\n07\n\nPsychology \u2014 Need for uniqueness explains the appeal of customisation; ritual and effort justification help explain how participation may increase perceived value.\n\nMY INTERPRETATION\n\nThe brand reframes a problem people are often asked to conceal as the starting point for a personalised, considered experience.",
+      "top": 6106,
+      "height": 1879,
+      "images": [],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0.36792, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-phone-concept.png"
+  },
+  {
+    "site": "source",
+    "viewport": "phone",
+    "section": "anti-fashion",
+    "data": {
+      "text": "STUDY \u2116 04\nOPTIMAL DISTINCTIVENESS\n\nANTI-FASHION\n\nBelonging Through Rebellion\n\nRICK OWENS \u00b7 COMME DES GAR\u00c7ONS \u00b7 MAISON MARGIELA \u00b7 JUNYA WATANABE\n\nPSYCHOLOGICAL LENS \u2014 OPTIMAL DISTINCTIVENESS \u2014 TO FEEL DIFFERENT WHILE STILL BELONGING\n\n01\n\nThese brands build worlds around rejecting conventional beauty standards, social expectations and traditional ideas of fashion.\n\n02\n\nRather than simply selling clothes, they create shared identities for people who feel disconnected from mainstream culture.\n\n03\n\nUnconventional designs let individuals express difference while finding belonging among people with similar values.\n\n04\n\nA psychological contradiction: wanting to be different while still wanting to belong.\n\n05\n\nTheir aesthetics become recognisable signs of shared values, making the brand part of the consumer's identity.\n\nMY INTERPRETATION\n\n\u201cThe desire to be different can itself become the foundation of a community.\u201d\n\nVISUAL ESSAY \u2014 SCROLL SIDEWAYS \u2192\n\nFIG. 01\nFIG. 02\nFIG. 03\nFIG. 04\nFIG. 05\nFIG. 06\nFIG. 07\n\nIMAGERY: RICK OWENS \u00b7 COMME DES GAR\u00c7ONS \u00b7 MAISON MARGIELA \u00b7 JUNYA WATANABE. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 7984,
+      "height": 2602,
+      "images": [
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/03f3787e98bcec53.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/ba0ef60121cfd0d3.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/6e42b5605f23d7e2.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/68d18b1fd08dfbd3.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/a13266a8eb10f736.jpg",
+          "loaded": true
+        },
+        {
+          "src": "",
+          "loaded": false
+        },
+        {
+          "src": "",
+          "loaded": false
+        },
+        {
+          "src": "",
+          "loaded": false
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0.48108, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-phone-anti-fashion.png"
+  },
+  {
+    "site": "source",
+    "viewport": "phone",
+    "section": "dom-perignon",
+    "data": {
+      "text": "STUDY \u2116 05\nPERCEIVED VALUE, SCARCITY AND THE MEANING ATTACHED TO TIME\n\nTHE PHILOSOPHY OF TIME AS THE ULTIMATE LUXURY\n\nDom P\u00e9rignon\n\nHow do you put a price on something no one can buy back?\n\nPSYCHOLOGICAL LENS \u2014 PERCEIVED VALUE, SCARCITY AND THE MEANING ATTACHED TO TIME\n\n01\n\nDom P\u00e9rignon builds its luxury positioning around the idea that good things take time.\n\n02\n\nVintage champagne reflects patience, craftsmanship and ageing, turning time into a symbol of exclusivity.\n\n03\n\nTime is a non-renewable resource: it cannot be bought back or recreated.\n\n04\n\nYears of ageing and refinement give consumers a story to attach to the product.\n\n05\n\nTime becomes part of perceived value and supports premium positioning.\n\nMY INTERPRETATION\n\nLuxury can be created by assigning value to something intangible, like time.\n\nIMAGERY: DOM P\u00c9RIGNON. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 10586,
+      "height": 2172,
+      "images": [
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/39afbb6767c83f5a.jpg",
+          "loaded": true
+        },
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/6894750dfe819a97.jpg",
+          "loaded": true
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0.637865, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-phone-dom-perignon.png"
+  },
+  {
+    "site": "source",
+    "viewport": "phone",
+    "section": "erd",
+    "data": {
+      "text": "STUDY \u2116 06\nATTENTION, EXPECTATION VIOLATION AND GROUP IDENTITY\n\nSHOCK VALUE IN THE ATTENTION ECONOMY\n\nEnfants Riches D\u00e9prim\u00e9s\n\nPSYCHOLOGICAL LENS \u2014 ATTENTION, EXPECTATION VIOLATION AND GROUP IDENTITY\n\n01\n\nUses shock, controversy and provocative imagery to stand out in an overcrowded media landscape.\n\n02\n\nMarilyn Manson's appearance at its Fall/Winter 2026 show on International Women's Day created a provocative contrast and sparked discussion.\n\n03\n\nUnexpected choices challenge expectations and can make people talk about and share the brand.\n\n04\n\nShock can create initial attention, but a consistent rebellious identity gives people a reason to stay interested.\n\n05\n\nConsumers who relate to the worldview may become emotionally invested, creating a cult-like following.\n\nMY INTERPRETATION\n\nShock can get attention, but a recognisable identity is what can turn attention into loyalty.\n\n\u2691 TO VERIFY BEFORE PUBLISHING: EXACT SHOW DETAILS AND CONTEXT. ALLEGATIONS ABOUT ANY INDIVIDUAL ARE NOT PRESENTED HERE AS ESTABLISHED FACT, AND CONTROVERSY DOES NOT AUTOMATICALLY CREATE POSITIVE BRAND VALUE.\n\nIMAGERY: ENFANTS RICHES D\u00c9PRIM\u00c9S. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 12758,
+      "height": 2354,
+      "images": [
+        {
+          "src": "https://manyas-creative-portfolio.lovable.app/site-assets/83c7704dd763555b.jpg",
+          "loaded": true
+        },
+        {
+          "src": "",
+          "loaded": false
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0.768739, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-phone-erd.png"
+  },
+  {
+    "site": "source",
+    "viewport": "phone",
+    "section": "approach",
+    "data": {
+      "text": "\u00a7 APPROACH\n\nPsychology \u00d7 culture \u00d7 strategy.\nI\nASK\n\nStart with a question: why do people choose, desire or identify with something?\n\nII\nLOOK CLOSER\n\nStudy the psychological and cultural forces behind that behaviour \u2014 identity, belonging, status, uncertainty.\n\nIII\nTRANSLATE\n\nTurn the observation into a brand strategy or positioning opportunity. Interpretations, not proven findings.",
+      "top": 15113,
+      "height": 1188,
+      "images": [],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0.910641, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-phone-approach.png"
+  },
+  {
+    "site": "source",
+    "viewport": "phone",
+    "section": "contact",
+    "data": {
+      "text": "\u00a7 CONTACT\nCORRESPONDENCE\nLET\u2019S TALK\nMEANING.\n\nManya Jayabalan\n\nBRAND STRATEGY \u00b7 CONSUMER PSYCHOLOGY \u00b7 CULTURE\n\nEMAIL\nmanyajay16@gmail.com\n\u2197\nINSTAGRAM\n@manyajay_\n\u2197\nPHONE\n81227 74309\n\u2197\n\u00a9 2026 MANYA JAYABALAN\nBRAND IMAGERY BELONGS TO ITS RESPECTIVE OWNERS.\nBACK TO INDEX \u2191",
+      "top": 16300,
+      "height": 890,
+      "images": [],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\">Index</a><ul class=\"flex gap-3 sm:gap-8\"><li><a class=\"underline-offset-4 hover:underline\" href=\"#work\">Work</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#about\">About</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#approach\">Approach</a></li><li><a class=\"underline-offset-4 hover:underline\" href=\"#contact\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0.982164, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/source-phone-contact.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "desktop",
+    "trigger": "CULTURAL CURRENCY",
+    "expected": "#matieres-fecales",
+    "observed": "http://localhost:8080/#matieres-fecales",
+    "status": "passed",
+    "scroll": 2763
+  },
+  {
+    "site": "preview",
+    "viewport": "desktop",
+    "trigger": "PERCEIVED CONTROL",
+    "expected": "#aesop",
+    "observed": "http://localhost:8080/#aesop",
+    "status": "passed",
+    "scroll": 5146
+  },
+  {
+    "site": "preview",
+    "viewport": "desktop",
+    "trigger": "CHROMA INTELLIGENCE",
+    "expected": "#concept",
+    "observed": "http://localhost:8080/#concept",
+    "status": "passed",
+    "scroll": 7362
+  },
+  {
+    "site": "preview",
+    "viewport": "desktop",
+    "trigger": "ANTI-FASHION",
+    "expected": "#anti-fashion",
+    "observed": "http://localhost:8080/#anti-fashion",
+    "status": "passed",
+    "scroll": 8842
+  },
+  {
+    "site": "preview",
+    "viewport": "desktop",
+    "trigger": "TIMELESSNESS",
+    "expected": "#dom-perignon",
+    "observed": "http://localhost:8080/#dom-perignon",
+    "status": "passed",
+    "scroll": 11261
+  },
+  {
+    "site": "preview",
+    "viewport": "desktop",
+    "trigger": "ATTENTION ECONOMY",
+    "expected": "#erd",
+    "observed": "http://localhost:8080/#erd",
+    "status": "passed",
+    "scroll": 13576
+  },
+  {
+    "site": "preview",
+    "viewport": "desktop",
+    "trigger": "ABOUT",
+    "expected": "#about",
+    "observed": "http://localhost:8080/#about",
+    "status": "passed",
+    "scroll": 1800
+  },
+  {
+    "site": "preview",
+    "viewport": "desktop",
+    "section": "index",
+    "data": {
+      "text": "CULTURAL CURRENCY\nPERCEIVED CONTROL\nCHROMA INTELLIGENCE\nANTI-FASHION\nTIMELESSNESS\nATTENTION ECONOMY\nMANYA\nJAYABALAN\n\nBRAND STRATEGY PORTFOLIO\n\nSCROLL TO EXPLORE \u2193",
+      "top": 0,
+      "height": 1800,
+      "images": [
+        {
+          "src": "http://localhost:8080/site-assets/07e0443d0bf71256.jpg",
+          "loaded": true
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-desktop-index.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "desktop",
+    "section": "about",
+    "data": {
+      "text": "\u00a7 ABOUT\n\nBrands sell objects.\nPeople buy meaning.\n\nI\u2019m Manya Jayabalan. I\u2019m interested in how brands shape identity, influence perception and create meaning through the products they sell.\n\nMy work explores the intersection of consumer psychology, culture and brand strategy \u2014 from the desire to belong or stand apart, to the stories that make certain objects feel valuable.",
+      "top": 1800,
+      "height": 648,
+      "images": [],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-desktop-about.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "desktop",
+    "section": "work",
+    "data": {
+      "text": "IDENTITY ARCHIVE\nSTUDY \u2116 01\nSOCIAL IDENTITY, REPRESENTATION AND BELONGING\n\nCULTURAL RELEVANCE AS A LUXURY STRATEGY\n\nMati\u00e8res F\u00e9cales\n\nWhat happens when a luxury label sells a point of view on the world, not just clothes?\n\nPSYCHOLOGICAL LENS \u2014 SOCIAL IDENTITY, REPRESENTATION AND BELONGING\n\n01\n\nUses cultural relevance as a key positioning strategy, releasing collections that reflect the social and political climate around them.\n\n02\n\nIts The 1% and The 99% collections connect with conversations around extreme wealth, growing class divisions and the struggles of ordinary people.\n\n03\n\nBy translating social tensions into fashion, the brand can make people feel seen, understood and represented.\n\n04\n\nIt challenges the exclusivity traditionally associated with luxury, giving people who feel disconnected from the industry a sense of belonging.\n\n05\n\nConsumers are not only buying clothes, but buying into a perspective that reflects their own frustrations or values.\n\nMY INTERPRETATION\n\nCultural frustration can become a way for a brand to build identity and emotional connection.\n\nIMAGERY: MATI\u00c8RES F\u00c9CALES. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.\n\nSTUDY \u2116 02\nILLUSION OF CONTROL AND PERCEIVED COMPETENCE\n\nTHE LUXURY OF KNOWING\n\nAesop\n\nPSYCHOLOGICAL LENS \u2014 ILLUSION OF CONTROL AND PERCEIVED COMPETENCE\n\n01\n\nThesis \u2014 Aesop intellectualises consumption. Buying feels like an informed choice, and that feeling can read as luxury.\n\n02\n\nMechanism \u2014 Ingredient lists, literary references, considered product language and distinctive store architecture reduce uncertainty when choosing.\n\n03\n\nConcept \u2014 Illusion of control: the feeling that you understand the choice and are making it on your own terms.\n\n04\n\nWhy it works \u2014 Buyers can feel informed rather than persuaded.\n\n05\n\nOpportunity \u2014 Invite customers deeper into the brand's thinking so their sense of control feels earned.\n\n06\n\nTension \u2014 As the brand grows, it must protect the specificity and credibility that make its world distinctive.\n\nMY INTERPRETATION\n\n\u201cA brand can make the act of choosing feel like a reflection of the consumer's knowledge and taste.\u201d\n\nIMAGERY: AESOP. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.\n\nSTUDY \u2116 03\nNEED FOR UNIQUENESS, RITUAL AND EFFORT JUSTIFICATION\n\nORIGINAL BRAND CONCEPT \u2014 AN ADAPTIVE CONCEALER\n\nChroma Intelligence\n\nWHAT IF THE THING PEOPLE ARE ASKED TO HIDE BECAME THE STARTING POINT OF LUXURY?\n\nPSYCHOLOGICAL LENS \u2014 NEED FOR UNIQUENESS, RITUAL AND EFFORT JUSTIFICATION\n\n01\n\nConcept \u2014 A colour-adapting concealer for people with hyperpigmentation, built around turning skincare into an intentional ritual.\n\n02\n\nCustomer \u2014 People often underserved by shade ranges, or made to feel their skin needs to be hidden.\n\n03\n\nProduct idea \u2014 Adapts to the customer's skin tone, with treatment ingredients intended to support skin over time. A concept, not a proven product claim.\n\n04\n\nDistribution \u2014 In-store only. The effort of visiting becomes part of the ritual.\n\n05\n\nExperience \u2014 An AI-assisted skin scan informs a personalised recommendation, making the customer an active participant. Not a medical diagnosis.\n\n06\n\nMission \u2014 Normalise skin differences by making them the starting point for a premium experience.\n\n07\n\nPsychology \u2014 Need for uniqueness explains the appeal of customisation; ritual and effort justification help explain how participation may increase perceived value.\n\nMY INTERPRETATION\n\nThe brand reframes a problem people are often asked to conceal as the starting point for a personalised, considered experience.\n\nSTUDY \u2116 04\nOPTIMAL DISTINCTIVENESS\n\nANTI-FASHION\n\nBelonging Through Rebellion\n\nRICK OWENS \u00b7 COMME DES GAR\u00c7ONS \u00b7 MAISON MARGIELA \u00b7 JUNYA WATANABE\n\nPSYCHOLOGICAL LENS \u2014 OPTIMAL DISTINCTIVENESS \u2014 TO FEEL DIFFERENT WHILE STILL BELONGING\n\n01\n\nThese brands build worlds around rejecting conventional beauty standards, social expectations and traditional ideas of fashion.\n\n02\n\nRather than simply selling clothes, they create shared identities for people who feel disconnected from mainstream culture.\n\n03\n\nUnconventional designs let individuals express difference while finding belonging among people with similar values.\n\n04\n\nA psychological contradiction: wanting to be different while still wanting to belong.\n\n05\n\nTheir aesthetics become recognisable signs of shared values, making the brand part of the consumer's identity.\n\nMY INTERPRETATION\n\n\u201cThe desire to be different can itself become the foundation of a community.\u201d\n\nVISUAL ESSAY \u2014 SCROLL SIDEWAYS \u2192\n\nFIG. 01\nFIG. 02\nFIG. 03\nFIG. 04\nFIG. 05\nFIG. 06\nFIG. 07\n\nIMAGERY: RICK OWENS \u00b7 COMME DES GAR\u00c7ONS \u00b7 MAISON MARGIELA \u00b7 JUNYA WATANABE. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.\n\nSTUDY \u2116 05\nPERCEIVED VALUE, SCARCITY AND THE MEANING ATTACHED TO TIME\n\nTHE PHILOSOPHY OF TIME AS THE ULTIMATE LUXURY\n\nDom P\u00e9rignon\n\nHow do you put a price on something no one can buy back?\n\nPSYCHOLOGICAL LENS \u2014 PERCEIVED VALUE, SCARCITY AND THE MEANING ATTACHED TO TIME\n\n01\n\nDom P\u00e9rignon builds its luxury positioning around the idea that good things take time.\n\n02\n\nVintage champagne reflects patience, craftsmanship and ageing, turning time into a symbol of exclusivity.\n\n03\n\nTime is a non-renewable resource: it cannot be bought back or recreated.\n\n04\n\nYears of ageing and refinement give consumers a story to attach to the product.\n\n05\n\nTime becomes part of perceived value and supports premium positioning.\n\nMY INTERPRETATION\n\nLuxury can be created by assigning value to something intangible, like time.\n\nIMAGERY: DOM P\u00c9RIGNON. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.\n\nSTUDY \u2116 06\nATTENTION, EXPECTATION VIOLATION AND GROUP IDENTITY\n\nSHOCK VALUE IN THE ATTENTION ECONOMY\n\nEnfants Riches D\u00e9prim\u00e9s\n\nPSYCHOLOGICAL LENS \u2014 ATTENTION, EXPECTATION VIOLATION AND GROUP IDENTITY\n\n01\n\nUses shock, controversy and provocative imagery to stand out in an overcrowded media landscape.\n\n02\n\nMarilyn Manson's appearance at its Fall/Winter 2026 show on International Women's Day created a provocative contrast and sparked discussion.\n\n03\n\nUnexpected choices challenge expectations and can make people talk about and share the brand.\n\n04\n\nShock can create initial attention, but a consistent rebellious identity gives people a reason to stay interested.\n\n05\n\nConsumers who relate to the worldview may become emotionally invested, creating a cult-like following.\n\nMY INTERPRETATION\n\nShock can get attention, but a recognisable identity is what can turn attention into loyalty.\n\n\u2691 TO VERIFY BEFORE PUBLISHING: EXACT SHOW DETAILS AND CONTEXT. ALLEGATIONS ABOUT ANY INDIVIDUAL ARE NOT PRESENTED HERE AS ESTABLISHED FACT, AND CONTROVERSY DOES NOT AUTOMATICALLY CREATE POSITIVE BRAND VALUE.\n\nIMAGERY: ENFANTS RICHES D\u00c9PRIM\u00c9S. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 2448,
+      "height": 13274,
+      "images": [
+        {
+          "src": "http://localhost:8080/site-assets/dc621fa40698e6c6.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/b17123ea38df7237.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/d6b66d82d12ca9ea.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/49db1ee200ae24b9.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/e7b68d42b6a6c099.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/c14948a1a0dc4285.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/c473a1dc06b189d6.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/5f8dcd626c85cf25.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/8c51a2b0b6cd565f.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/f645427ef3369bd6.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/8244a2d1f73d26f3.jpg",
+          "loaded": true
+        },
+        {
+          "src": "",
+          "loaded": false
+        },
+        {
+          "src": "",
+          "loaded": false
+        },
+        {
+          "src": "http://localhost:8080/site-assets/cf7bcc943f6b679a.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/c8beb5325086eb03.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/f59af86de0b2038f.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/8e757e8b140dd276.jpg",
+          "loaded": true
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-desktop-work.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "desktop",
+    "section": "matieres-fecales",
+    "data": {
+      "text": "STUDY \u2116 01\nSOCIAL IDENTITY, REPRESENTATION AND BELONGING\n\nCULTURAL RELEVANCE AS A LUXURY STRATEGY\n\nMati\u00e8res F\u00e9cales\n\nWhat happens when a luxury label sells a point of view on the world, not just clothes?\n\nPSYCHOLOGICAL LENS \u2014 SOCIAL IDENTITY, REPRESENTATION AND BELONGING\n\n01\n\nUses cultural relevance as a key positioning strategy, releasing collections that reflect the social and political climate around them.\n\n02\n\nIts The 1% and The 99% collections connect with conversations around extreme wealth, growing class divisions and the struggles of ordinary people.\n\n03\n\nBy translating social tensions into fashion, the brand can make people feel seen, understood and represented.\n\n04\n\nIt challenges the exclusivity traditionally associated with luxury, giving people who feel disconnected from the industry a sense of belonging.\n\n05\n\nConsumers are not only buying clothes, but buying into a perspective that reflects their own frustrations or values.\n\nMY INTERPRETATION\n\nCultural frustration can become a way for a brand to build identity and emotional connection.\n\nIMAGERY: MATI\u00c8RES F\u00c9CALES. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 2763,
+      "height": 2383,
+      "images": [
+        {
+          "src": "http://localhost:8080/site-assets/dc621fa40698e6c6.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/b17123ea38df7237.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/d6b66d82d12ca9ea.jpg",
+          "loaded": true
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-desktop-matieres-fecales.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "desktop",
+    "section": "aesop",
+    "data": {
+      "text": "STUDY \u2116 02\nILLUSION OF CONTROL AND PERCEIVED COMPETENCE\n\nTHE LUXURY OF KNOWING\n\nAesop\n\nPSYCHOLOGICAL LENS \u2014 ILLUSION OF CONTROL AND PERCEIVED COMPETENCE\n\n01\n\nThesis \u2014 Aesop intellectualises consumption. Buying feels like an informed choice, and that feeling can read as luxury.\n\n02\n\nMechanism \u2014 Ingredient lists, literary references, considered product language and distinctive store architecture reduce uncertainty when choosing.\n\n03\n\nConcept \u2014 Illusion of control: the feeling that you understand the choice and are making it on your own terms.\n\n04\n\nWhy it works \u2014 Buyers can feel informed rather than persuaded.\n\n05\n\nOpportunity \u2014 Invite customers deeper into the brand's thinking so their sense of control feels earned.\n\n06\n\nTension \u2014 As the brand grows, it must protect the specificity and credibility that make its world distinctive.\n\nMY INTERPRETATION\n\n\u201cA brand can make the act of choosing feel like a reflection of the consumer's knowledge and taste.\u201d\n\nIMAGERY: AESOP. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 5146,
+      "height": 2217,
+      "images": [
+        {
+          "src": "http://localhost:8080/site-assets/49db1ee200ae24b9.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/e7b68d42b6a6c099.jpg",
+          "loaded": true
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-desktop-aesop.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "desktop",
+    "section": "concept",
+    "data": {
+      "text": "STUDY \u2116 03\nNEED FOR UNIQUENESS, RITUAL AND EFFORT JUSTIFICATION\n\nORIGINAL BRAND CONCEPT \u2014 AN ADAPTIVE CONCEALER\n\nChroma Intelligence\n\nWHAT IF THE THING PEOPLE ARE ASKED TO HIDE BECAME THE STARTING POINT OF LUXURY?\n\nPSYCHOLOGICAL LENS \u2014 NEED FOR UNIQUENESS, RITUAL AND EFFORT JUSTIFICATION\n\n01\n\nConcept \u2014 A colour-adapting concealer for people with hyperpigmentation, built around turning skincare into an intentional ritual.\n\n02\n\nCustomer \u2014 People often underserved by shade ranges, or made to feel their skin needs to be hidden.\n\n03\n\nProduct idea \u2014 Adapts to the customer's skin tone, with treatment ingredients intended to support skin over time. A concept, not a proven product claim.\n\n04\n\nDistribution \u2014 In-store only. The effort of visiting becomes part of the ritual.\n\n05\n\nExperience \u2014 An AI-assisted skin scan informs a personalised recommendation, making the customer an active participant. Not a medical diagnosis.\n\n06\n\nMission \u2014 Normalise skin differences by making them the starting point for a premium experience.\n\n07\n\nPsychology \u2014 Need for uniqueness explains the appeal of customisation; ritual and effort justification help explain how participation may increase perceived value.\n\nMY INTERPRETATION\n\nThe brand reframes a problem people are often asked to conceal as the starting point for a personalised, considered experience.",
+      "top": 7362,
+      "height": 1479,
+      "images": [],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-desktop-concept.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "desktop",
+    "section": "anti-fashion",
+    "data": {
+      "text": "STUDY \u2116 04\nOPTIMAL DISTINCTIVENESS\n\nANTI-FASHION\n\nBelonging Through Rebellion\n\nRICK OWENS \u00b7 COMME DES GAR\u00c7ONS \u00b7 MAISON MARGIELA \u00b7 JUNYA WATANABE\n\nPSYCHOLOGICAL LENS \u2014 OPTIMAL DISTINCTIVENESS \u2014 TO FEEL DIFFERENT WHILE STILL BELONGING\n\n01\n\nThese brands build worlds around rejecting conventional beauty standards, social expectations and traditional ideas of fashion.\n\n02\n\nRather than simply selling clothes, they create shared identities for people who feel disconnected from mainstream culture.\n\n03\n\nUnconventional designs let individuals express difference while finding belonging among people with similar values.\n\n04\n\nA psychological contradiction: wanting to be different while still wanting to belong.\n\n05\n\nTheir aesthetics become recognisable signs of shared values, making the brand part of the consumer's identity.\n\nMY INTERPRETATION\n\n\u201cThe desire to be different can itself become the foundation of a community.\u201d\n\nVISUAL ESSAY \u2014 SCROLL SIDEWAYS \u2192\n\nFIG. 01\nFIG. 02\nFIG. 03\nFIG. 04\nFIG. 05\nFIG. 06\nFIG. 07\n\nIMAGERY: RICK OWENS \u00b7 COMME DES GAR\u00c7ONS \u00b7 MAISON MARGIELA \u00b7 JUNYA WATANABE. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 8842,
+      "height": 2419,
+      "images": [
+        {
+          "src": "http://localhost:8080/site-assets/c14948a1a0dc4285.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/c473a1dc06b189d6.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/5f8dcd626c85cf25.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/8c51a2b0b6cd565f.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/f645427ef3369bd6.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/8244a2d1f73d26f3.jpg",
+          "loaded": true
+        },
+        {
+          "src": "",
+          "loaded": false
+        },
+        {
+          "src": "",
+          "loaded": false
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-desktop-anti-fashion.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "desktop",
+    "section": "dom-perignon",
+    "data": {
+      "text": "STUDY \u2116 05\nPERCEIVED VALUE, SCARCITY AND THE MEANING ATTACHED TO TIME\n\nTHE PHILOSOPHY OF TIME AS THE ULTIMATE LUXURY\n\nDom P\u00e9rignon\n\nHow do you put a price on something no one can buy back?\n\nPSYCHOLOGICAL LENS \u2014 PERCEIVED VALUE, SCARCITY AND THE MEANING ATTACHED TO TIME\n\n01\n\nDom P\u00e9rignon builds its luxury positioning around the idea that good things take time.\n\n02\n\nVintage champagne reflects patience, craftsmanship and ageing, turning time into a symbol of exclusivity.\n\n03\n\nTime is a non-renewable resource: it cannot be bought back or recreated.\n\n04\n\nYears of ageing and refinement give consumers a story to attach to the product.\n\n05\n\nTime becomes part of perceived value and supports premium positioning.\n\nMY INTERPRETATION\n\nLuxury can be created by assigning value to something intangible, like time.\n\nIMAGERY: DOM P\u00c9RIGNON. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 11260,
+      "height": 2315,
+      "images": [
+        {
+          "src": "http://localhost:8080/site-assets/cf7bcc943f6b679a.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/c8beb5325086eb03.jpg",
+          "loaded": true
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-desktop-dom-perignon.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "desktop",
+    "section": "erd",
+    "data": {
+      "text": "STUDY \u2116 06\nATTENTION, EXPECTATION VIOLATION AND GROUP IDENTITY\n\nSHOCK VALUE IN THE ATTENTION ECONOMY\n\nEnfants Riches D\u00e9prim\u00e9s\n\nPSYCHOLOGICAL LENS \u2014 ATTENTION, EXPECTATION VIOLATION AND GROUP IDENTITY\n\n01\n\nUses shock, controversy and provocative imagery to stand out in an overcrowded media landscape.\n\n02\n\nMarilyn Manson's appearance at its Fall/Winter 2026 show on International Women's Day created a provocative contrast and sparked discussion.\n\n03\n\nUnexpected choices challenge expectations and can make people talk about and share the brand.\n\n04\n\nShock can create initial attention, but a consistent rebellious identity gives people a reason to stay interested.\n\n05\n\nConsumers who relate to the worldview may become emotionally invested, creating a cult-like following.\n\nMY INTERPRETATION\n\nShock can get attention, but a recognisable identity is what can turn attention into loyalty.\n\n\u2691 TO VERIFY BEFORE PUBLISHING: EXACT SHOW DETAILS AND CONTEXT. ALLEGATIONS ABOUT ANY INDIVIDUAL ARE NOT PRESENTED HERE AS ESTABLISHED FACT, AND CONTROVERSY DOES NOT AUTOMATICALLY CREATE POSITIVE BRAND VALUE.\n\nIMAGERY: ENFANTS RICHES D\u00c9PRIM\u00c9S. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 13576,
+      "height": 2146,
+      "images": [
+        {
+          "src": "http://localhost:8080/site-assets/f59af86de0b2038f.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/8e757e8b140dd276.jpg",
+          "loaded": true
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-desktop-erd.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "desktop",
+    "section": "approach",
+    "data": {
+      "text": "\u00a7 APPROACH\n\nPsychology \u00d7 culture \u00d7 strategy.\nI\nASK\n\nStart with a question: why do people choose, desire or identify with something?\n\nII\nLOOK CLOSER\n\nStudy the psychological and cultural forces behind that behaviour \u2014 identity, belonging, status, uncertainty.\n\nIII\nTRANSLATE\n\nTurn the observation into a brand strategy or positioning opportunity. Interpretations, not proven findings.",
+      "top": 15722,
+      "height": 826,
+      "images": [],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-desktop-approach.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "desktop",
+    "section": "contact",
+    "data": {
+      "text": "\u00a7 CONTACT\nCORRESPONDENCE\nLET\u2019S TALK\nMEANING.\n\nManya Jayabalan\n\nBRAND STRATEGY \u00b7 CONSUMER PSYCHOLOGY \u00b7 CULTURE\n\nEMAIL\nmanyajay16@gmail.com\n\u2197\nINSTAGRAM\n@manyajay_\n\u2197\nPHONE\n81227 74309\n\u2197\n\u00a9 2026 MANYA JAYABALAN\nBRAND IMAGERY BELONGS TO ITS RESPECTIVE OWNERS.\nBACK TO INDEX \u2191",
+      "top": 16548,
+      "height": 1800,
+      "images": [],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-desktop-contact.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "phone",
+    "trigger": "CULTURAL CURRENCY",
+    "expected": "#matieres-fecales",
+    "observed": "http://localhost:8080/#matieres-fecales",
+    "status": "passed",
+    "scroll": 1460
+  },
+  {
+    "site": "preview",
+    "viewport": "phone",
+    "trigger": "PERCEIVED CONTROL",
+    "expected": "#aesop",
+    "observed": "http://localhost:8080/#aesop",
+    "status": "passed",
+    "scroll": 3822
+  },
+  {
+    "site": "preview",
+    "viewport": "phone",
+    "trigger": "CHROMA INTELLIGENCE",
+    "expected": "#concept",
+    "observed": "http://localhost:8080/#concept",
+    "status": "passed",
+    "scroll": 6105
+  },
+  {
+    "site": "preview",
+    "viewport": "phone",
+    "trigger": "ANTI-FASHION",
+    "expected": "#anti-fashion",
+    "observed": "http://localhost:8080/#anti-fashion",
+    "status": "passed",
+    "scroll": 7984
+  },
+  {
+    "site": "preview",
+    "viewport": "phone",
+    "trigger": "TIMELESSNESS",
+    "expected": "#dom-perignon",
+    "observed": "http://localhost:8080/#dom-perignon",
+    "status": "passed",
+    "scroll": 10586
+  },
+  {
+    "site": "preview",
+    "viewport": "phone",
+    "trigger": "ATTENTION ECONOMY",
+    "expected": "#erd",
+    "observed": "http://localhost:8080/#erd",
+    "status": "passed",
+    "scroll": 12758
+  },
+  {
+    "site": "preview",
+    "viewport": "phone",
+    "trigger": "ABOUT",
+    "expected": "#about",
+    "observed": "http://localhost:8080/#about",
+    "status": "passed",
+    "scroll": 594
+  },
+  {
+    "site": "preview",
+    "viewport": "phone",
+    "section": "index",
+    "data": {
+      "text": "CULTURAL CURRENCY\nPERCEIVED CONTROL\nCHROMA INTELLIGENCE\nANTI-FASHION\nTIMELESSNESS\nATTENTION ECONOMY\nMANYA\nJAYABALAN\n\nBRAND STRATEGY PORTFOLIO\n\nSCROLL TO EXPLORE \u2193",
+      "top": 0,
+      "height": 594,
+      "images": [
+        {
+          "src": "http://localhost:8080/site-assets/07e0443d0bf71256.jpg",
+          "loaded": true
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-phone-index.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "phone",
+    "section": "about",
+    "data": {
+      "text": "\u00a7 ABOUT\n\nBrands sell objects.\nPeople buy meaning.\n\nI\u2019m Manya Jayabalan. I\u2019m interested in how brands shape identity, influence perception and create meaning through the products they sell.\n\nMy work explores the intersection of consumer psychology, culture and brand strategy \u2014 from the desire to belong or stand apart, to the stories that make certain objects feel valuable.",
+      "top": 594,
+      "height": 660,
+      "images": [],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-phone-about.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "phone",
+    "section": "work",
+    "data": {
+      "text": "IDENTITY ARCHIVE\nSTUDY \u2116 01\nSOCIAL IDENTITY, REPRESENTATION AND BELONGING\n\nCULTURAL RELEVANCE AS A LUXURY STRATEGY\n\nMati\u00e8res F\u00e9cales\n\nWhat happens when a luxury label sells a point of view on the world, not just clothes?\n\nPSYCHOLOGICAL LENS \u2014 SOCIAL IDENTITY, REPRESENTATION AND BELONGING\n\n01\n\nUses cultural relevance as a key positioning strategy, releasing collections that reflect the social and political climate around them.\n\n02\n\nIts The 1% and The 99% collections connect with conversations around extreme wealth, growing class divisions and the struggles of ordinary people.\n\n03\n\nBy translating social tensions into fashion, the brand can make people feel seen, understood and represented.\n\n04\n\nIt challenges the exclusivity traditionally associated with luxury, giving people who feel disconnected from the industry a sense of belonging.\n\n05\n\nConsumers are not only buying clothes, but buying into a perspective that reflects their own frustrations or values.\n\nMY INTERPRETATION\n\nCultural frustration can become a way for a brand to build identity and emotional connection.\n\nIMAGERY: MATI\u00c8RES F\u00c9CALES. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.\n\nSTUDY \u2116 02\nILLUSION OF CONTROL AND PERCEIVED COMPETENCE\n\nTHE LUXURY OF KNOWING\n\nAesop\n\nPSYCHOLOGICAL LENS \u2014 ILLUSION OF CONTROL AND PERCEIVED COMPETENCE\n\n01\n\nThesis \u2014 Aesop intellectualises consumption. Buying feels like an informed choice, and that feeling can read as luxury.\n\n02\n\nMechanism \u2014 Ingredient lists, literary references, considered product language and distinctive store architecture reduce uncertainty when choosing.\n\n03\n\nConcept \u2014 Illusion of control: the feeling that you understand the choice and are making it on your own terms.\n\n04\n\nWhy it works \u2014 Buyers can feel informed rather than persuaded.\n\n05\n\nOpportunity \u2014 Invite customers deeper into the brand's thinking so their sense of control feels earned.\n\n06\n\nTension \u2014 As the brand grows, it must protect the specificity and credibility that make its world distinctive.\n\nMY INTERPRETATION\n\n\u201cA brand can make the act of choosing feel like a reflection of the consumer's knowledge and taste.\u201d\n\nIMAGERY: AESOP. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.\n\nSTUDY \u2116 03\nNEED FOR UNIQUENESS, RITUAL AND EFFORT JUSTIFICATION\n\nORIGINAL BRAND CONCEPT \u2014 AN ADAPTIVE CONCEALER\n\nChroma Intelligence\n\nWHAT IF THE THING PEOPLE ARE ASKED TO HIDE BECAME THE STARTING POINT OF LUXURY?\n\nPSYCHOLOGICAL LENS \u2014 NEED FOR UNIQUENESS, RITUAL AND EFFORT JUSTIFICATION\n\n01\n\nConcept \u2014 A colour-adapting concealer for people with hyperpigmentation, built around turning skincare into an intentional ritual.\n\n02\n\nCustomer \u2014 People often underserved by shade ranges, or made to feel their skin needs to be hidden.\n\n03\n\nProduct idea \u2014 Adapts to the customer's skin tone, with treatment ingredients intended to support skin over time. A concept, not a proven product claim.\n\n04\n\nDistribution \u2014 In-store only. The effort of visiting becomes part of the ritual.\n\n05\n\nExperience \u2014 An AI-assisted skin scan informs a personalised recommendation, making the customer an active participant. Not a medical diagnosis.\n\n06\n\nMission \u2014 Normalise skin differences by making them the starting point for a premium experience.\n\n07\n\nPsychology \u2014 Need for uniqueness explains the appeal of customisation; ritual and effort justification help explain how participation may increase perceived value.\n\nMY INTERPRETATION\n\nThe brand reframes a problem people are often asked to conceal as the starting point for a personalised, considered experience.\n\nSTUDY \u2116 04\nOPTIMAL DISTINCTIVENESS\n\nANTI-FASHION\n\nBelonging Through Rebellion\n\nRICK OWENS \u00b7 COMME DES GAR\u00c7ONS \u00b7 MAISON MARGIELA \u00b7 JUNYA WATANABE\n\nPSYCHOLOGICAL LENS \u2014 OPTIMAL DISTINCTIVENESS \u2014 TO FEEL DIFFERENT WHILE STILL BELONGING\n\n01\n\nThese brands build worlds around rejecting conventional beauty standards, social expectations and traditional ideas of fashion.\n\n02\n\nRather than simply selling clothes, they create shared identities for people who feel disconnected from mainstream culture.\n\n03\n\nUnconventional designs let individuals express difference while finding belonging among people with similar values.\n\n04\n\nA psychological contradiction: wanting to be different while still wanting to belong.\n\n05\n\nTheir aesthetics become recognisable signs of shared values, making the brand part of the consumer's identity.\n\nMY INTERPRETATION\n\n\u201cThe desire to be different can itself become the foundation of a community.\u201d\n\nVISUAL ESSAY \u2014 SCROLL SIDEWAYS \u2192\n\nFIG. 01\nFIG. 02\nFIG. 03\nFIG. 04\nFIG. 05\nFIG. 06\nFIG. 07\n\nIMAGERY: RICK OWENS \u00b7 COMME DES GAR\u00c7ONS \u00b7 MAISON MARGIELA \u00b7 JUNYA WATANABE. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.\n\nSTUDY \u2116 05\nPERCEIVED VALUE, SCARCITY AND THE MEANING ATTACHED TO TIME\n\nTHE PHILOSOPHY OF TIME AS THE ULTIMATE LUXURY\n\nDom P\u00e9rignon\n\nHow do you put a price on something no one can buy back?\n\nPSYCHOLOGICAL LENS \u2014 PERCEIVED VALUE, SCARCITY AND THE MEANING ATTACHED TO TIME\n\n01\n\nDom P\u00e9rignon builds its luxury positioning around the idea that good things take time.\n\n02\n\nVintage champagne reflects patience, craftsmanship and ageing, turning time into a symbol of exclusivity.\n\n03\n\nTime is a non-renewable resource: it cannot be bought back or recreated.\n\n04\n\nYears of ageing and refinement give consumers a story to attach to the product.\n\n05\n\nTime becomes part of perceived value and supports premium positioning.\n\nMY INTERPRETATION\n\nLuxury can be created by assigning value to something intangible, like time.\n\nIMAGERY: DOM P\u00c9RIGNON. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.\n\nSTUDY \u2116 06\nATTENTION, EXPECTATION VIOLATION AND GROUP IDENTITY\n\nSHOCK VALUE IN THE ATTENTION ECONOMY\n\nEnfants Riches D\u00e9prim\u00e9s\n\nPSYCHOLOGICAL LENS \u2014 ATTENTION, EXPECTATION VIOLATION AND GROUP IDENTITY\n\n01\n\nUses shock, controversy and provocative imagery to stand out in an overcrowded media landscape.\n\n02\n\nMarilyn Manson's appearance at its Fall/Winter 2026 show on International Women's Day created a provocative contrast and sparked discussion.\n\n03\n\nUnexpected choices challenge expectations and can make people talk about and share the brand.\n\n04\n\nShock can create initial attention, but a consistent rebellious identity gives people a reason to stay interested.\n\n05\n\nConsumers who relate to the worldview may become emotionally invested, creating a cult-like following.\n\nMY INTERPRETATION\n\nShock can get attention, but a recognisable identity is what can turn attention into loyalty.\n\n\u2691 TO VERIFY BEFORE PUBLISHING: EXACT SHOW DETAILS AND CONTEXT. ALLEGATIONS ABOUT ANY INDIVIDUAL ARE NOT PRESENTED HERE AS ESTABLISHED FACT, AND CONTROVERSY DOES NOT AUTOMATICALLY CREATE POSITIVE BRAND VALUE.\n\nIMAGERY: ENFANTS RICHES D\u00c9PRIM\u00c9S. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 1254,
+      "height": 13858,
+      "images": [
+        {
+          "src": "http://localhost:8080/site-assets/dc621fa40698e6c6.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/b17123ea38df7237.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/d6b66d82d12ca9ea.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/49db1ee200ae24b9.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/e7b68d42b6a6c099.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/c14948a1a0dc4285.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/c473a1dc06b189d6.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/5f8dcd626c85cf25.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/8c51a2b0b6cd565f.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/f645427ef3369bd6.jpg",
+          "loaded": true
+        },
+        {
+          "src": "",
+          "loaded": false
+        },
+        {
+          "src": "",
+          "loaded": false
+        },
+        {
+          "src": "",
+          "loaded": false
+        },
+        {
+          "src": "http://localhost:8080/site-assets/cf7bcc943f6b679a.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/c8beb5325086eb03.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/f59af86de0b2038f.jpg",
+          "loaded": true
+        },
+        {
+          "src": "",
+          "loaded": false
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-phone-work.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "phone",
+    "section": "matieres-fecales",
+    "data": {
+      "text": "STUDY \u2116 01\nSOCIAL IDENTITY, REPRESENTATION AND BELONGING\n\nCULTURAL RELEVANCE AS A LUXURY STRATEGY\n\nMati\u00e8res F\u00e9cales\n\nWhat happens when a luxury label sells a point of view on the world, not just clothes?\n\nPSYCHOLOGICAL LENS \u2014 SOCIAL IDENTITY, REPRESENTATION AND BELONGING\n\n01\n\nUses cultural relevance as a key positioning strategy, releasing collections that reflect the social and political climate around them.\n\n02\n\nIts The 1% and The 99% collections connect with conversations around extreme wealth, growing class divisions and the struggles of ordinary people.\n\n03\n\nBy translating social tensions into fashion, the brand can make people feel seen, understood and represented.\n\n04\n\nIt challenges the exclusivity traditionally associated with luxury, giving people who feel disconnected from the industry a sense of belonging.\n\n05\n\nConsumers are not only buying clothes, but buying into a perspective that reflects their own frustrations or values.\n\nMY INTERPRETATION\n\nCultural frustration can become a way for a brand to build identity and emotional connection.\n\nIMAGERY: MATI\u00c8RES F\u00c9CALES. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 1460,
+      "height": 2362,
+      "images": [
+        {
+          "src": "http://localhost:8080/site-assets/dc621fa40698e6c6.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/b17123ea38df7237.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/d6b66d82d12ca9ea.jpg",
+          "loaded": true
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-phone-matieres-fecales.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "phone",
+    "section": "aesop",
+    "data": {
+      "text": "STUDY \u2116 02\nILLUSION OF CONTROL AND PERCEIVED COMPETENCE\n\nTHE LUXURY OF KNOWING\n\nAesop\n\nPSYCHOLOGICAL LENS \u2014 ILLUSION OF CONTROL AND PERCEIVED COMPETENCE\n\n01\n\nThesis \u2014 Aesop intellectualises consumption. Buying feels like an informed choice, and that feeling can read as luxury.\n\n02\n\nMechanism \u2014 Ingredient lists, literary references, considered product language and distinctive store architecture reduce uncertainty when choosing.\n\n03\n\nConcept \u2014 Illusion of control: the feeling that you understand the choice and are making it on your own terms.\n\n04\n\nWhy it works \u2014 Buyers can feel informed rather than persuaded.\n\n05\n\nOpportunity \u2014 Invite customers deeper into the brand's thinking so their sense of control feels earned.\n\n06\n\nTension \u2014 As the brand grows, it must protect the specificity and credibility that make its world distinctive.\n\nMY INTERPRETATION\n\n\u201cA brand can make the act of choosing feel like a reflection of the consumer's knowledge and taste.\u201d\n\nIMAGERY: AESOP. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 3821,
+      "height": 2283,
+      "images": [
+        {
+          "src": "http://localhost:8080/site-assets/49db1ee200ae24b9.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/e7b68d42b6a6c099.jpg",
+          "loaded": true
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-phone-aesop.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "phone",
+    "section": "concept",
+    "data": {
+      "text": "STUDY \u2116 03\nNEED FOR UNIQUENESS, RITUAL AND EFFORT JUSTIFICATION\n\nORIGINAL BRAND CONCEPT \u2014 AN ADAPTIVE CONCEALER\n\nChroma Intelligence\n\nWHAT IF THE THING PEOPLE ARE ASKED TO HIDE BECAME THE STARTING POINT OF LUXURY?\n\nPSYCHOLOGICAL LENS \u2014 NEED FOR UNIQUENESS, RITUAL AND EFFORT JUSTIFICATION\n\n01\n\nConcept \u2014 A colour-adapting concealer for people with hyperpigmentation, built around turning skincare into an intentional ritual.\n\n02\n\nCustomer \u2014 People often underserved by shade ranges, or made to feel their skin needs to be hidden.\n\n03\n\nProduct idea \u2014 Adapts to the customer's skin tone, with treatment ingredients intended to support skin over time. A concept, not a proven product claim.\n\n04\n\nDistribution \u2014 In-store only. The effort of visiting becomes part of the ritual.\n\n05\n\nExperience \u2014 An AI-assisted skin scan informs a personalised recommendation, making the customer an active participant. Not a medical diagnosis.\n\n06\n\nMission \u2014 Normalise skin differences by making them the starting point for a premium experience.\n\n07\n\nPsychology \u2014 Need for uniqueness explains the appeal of customisation; ritual and effort justification help explain how participation may increase perceived value.\n\nMY INTERPRETATION\n\nThe brand reframes a problem people are often asked to conceal as the starting point for a personalised, considered experience.",
+      "top": 6106,
+      "height": 1879,
+      "images": [],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-phone-concept.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "phone",
+    "section": "anti-fashion",
+    "data": {
+      "text": "STUDY \u2116 04\nOPTIMAL DISTINCTIVENESS\n\nANTI-FASHION\n\nBelonging Through Rebellion\n\nRICK OWENS \u00b7 COMME DES GAR\u00c7ONS \u00b7 MAISON MARGIELA \u00b7 JUNYA WATANABE\n\nPSYCHOLOGICAL LENS \u2014 OPTIMAL DISTINCTIVENESS \u2014 TO FEEL DIFFERENT WHILE STILL BELONGING\n\n01\n\nThese brands build worlds around rejecting conventional beauty standards, social expectations and traditional ideas of fashion.\n\n02\n\nRather than simply selling clothes, they create shared identities for people who feel disconnected from mainstream culture.\n\n03\n\nUnconventional designs let individuals express difference while finding belonging among people with similar values.\n\n04\n\nA psychological contradiction: wanting to be different while still wanting to belong.\n\n05\n\nTheir aesthetics become recognisable signs of shared values, making the brand part of the consumer's identity.\n\nMY INTERPRETATION\n\n\u201cThe desire to be different can itself become the foundation of a community.\u201d\n\nVISUAL ESSAY \u2014 SCROLL SIDEWAYS \u2192\n\nFIG. 01\nFIG. 02\nFIG. 03\nFIG. 04\nFIG. 05\nFIG. 06\nFIG. 07\n\nIMAGERY: RICK OWENS \u00b7 COMME DES GAR\u00c7ONS \u00b7 MAISON MARGIELA \u00b7 JUNYA WATANABE. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 7984,
+      "height": 2602,
+      "images": [
+        {
+          "src": "http://localhost:8080/site-assets/c14948a1a0dc4285.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/c473a1dc06b189d6.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/5f8dcd626c85cf25.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/8c51a2b0b6cd565f.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/f645427ef3369bd6.jpg",
+          "loaded": true
+        },
+        {
+          "src": "",
+          "loaded": false
+        },
+        {
+          "src": "",
+          "loaded": false
+        },
+        {
+          "src": "",
+          "loaded": false
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-phone-anti-fashion.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "phone",
+    "section": "dom-perignon",
+    "data": {
+      "text": "STUDY \u2116 05\nPERCEIVED VALUE, SCARCITY AND THE MEANING ATTACHED TO TIME\n\nTHE PHILOSOPHY OF TIME AS THE ULTIMATE LUXURY\n\nDom P\u00e9rignon\n\nHow do you put a price on something no one can buy back?\n\nPSYCHOLOGICAL LENS \u2014 PERCEIVED VALUE, SCARCITY AND THE MEANING ATTACHED TO TIME\n\n01\n\nDom P\u00e9rignon builds its luxury positioning around the idea that good things take time.\n\n02\n\nVintage champagne reflects patience, craftsmanship and ageing, turning time into a symbol of exclusivity.\n\n03\n\nTime is a non-renewable resource: it cannot be bought back or recreated.\n\n04\n\nYears of ageing and refinement give consumers a story to attach to the product.\n\n05\n\nTime becomes part of perceived value and supports premium positioning.\n\nMY INTERPRETATION\n\nLuxury can be created by assigning value to something intangible, like time.\n\nIMAGERY: DOM P\u00c9RIGNON. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 10586,
+      "height": 2172,
+      "images": [
+        {
+          "src": "http://localhost:8080/site-assets/cf7bcc943f6b679a.jpg",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:8080/site-assets/c8beb5325086eb03.jpg",
+          "loaded": true
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-phone-dom-perignon.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "phone",
+    "section": "erd",
+    "data": {
+      "text": "STUDY \u2116 06\nATTENTION, EXPECTATION VIOLATION AND GROUP IDENTITY\n\nSHOCK VALUE IN THE ATTENTION ECONOMY\n\nEnfants Riches D\u00e9prim\u00e9s\n\nPSYCHOLOGICAL LENS \u2014 ATTENTION, EXPECTATION VIOLATION AND GROUP IDENTITY\n\n01\n\nUses shock, controversy and provocative imagery to stand out in an overcrowded media landscape.\n\n02\n\nMarilyn Manson's appearance at its Fall/Winter 2026 show on International Women's Day created a provocative contrast and sparked discussion.\n\n03\n\nUnexpected choices challenge expectations and can make people talk about and share the brand.\n\n04\n\nShock can create initial attention, but a consistent rebellious identity gives people a reason to stay interested.\n\n05\n\nConsumers who relate to the worldview may become emotionally invested, creating a cult-like following.\n\nMY INTERPRETATION\n\nShock can get attention, but a recognisable identity is what can turn attention into loyalty.\n\n\u2691 TO VERIFY BEFORE PUBLISHING: EXACT SHOW DETAILS AND CONTEXT. ALLEGATIONS ABOUT ANY INDIVIDUAL ARE NOT PRESENTED HERE AS ESTABLISHED FACT, AND CONTROVERSY DOES NOT AUTOMATICALLY CREATE POSITIVE BRAND VALUE.\n\nIMAGERY: ENFANTS RICHES D\u00c9PRIM\u00c9S. REFERENCE ONLY \u2014 NOT ORIGINAL WORK.",
+      "top": 12758,
+      "height": 2354,
+      "images": [
+        {
+          "src": "http://localhost:8080/site-assets/f59af86de0b2038f.jpg",
+          "loaded": true
+        },
+        {
+          "src": "",
+          "loaded": false
+        }
+      ],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-phone-erd.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "phone",
+    "section": "approach",
+    "data": {
+      "text": "\u00a7 APPROACH\n\nPsychology \u00d7 culture \u00d7 strategy.\nI\nASK\n\nStart with a question: why do people choose, desire or identify with something?\n\nII\nLOOK CLOSER\n\nStudy the psychological and cultural forces behind that behaviour \u2014 identity, belonging, status, uncertainty.\n\nIII\nTRANSLATE\n\nTurn the observation into a brand strategy or positioning opportunity. Interpretations, not proven findings.",
+      "top": 15113,
+      "height": 1188,
+      "images": [],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-phone-approach.png"
+  },
+  {
+    "site": "preview",
+    "viewport": "phone",
+    "section": "contact",
+    "data": {
+      "text": "\u00a7 CONTACT\nCORRESPONDENCE\nLET\u2019S TALK\nMEANING.\n\nManya Jayabalan\n\nBRAND STRATEGY \u00b7 CONSUMER PSYCHOLOGY \u00b7 CULTURE\n\nEMAIL\nmanyajay16@gmail.com\n\u2197\nINSTAGRAM\n@manyajay_\n\u2197\nPHONE\n81227 74309\n\u2197\n\u00a9 2026 MANYA JAYABALAN\nBRAND IMAGERY BELONGS TO ITS RESPECTIVE OWNERS.\nBACK TO INDEX \u2191",
+      "top": 16300,
+      "height": 890,
+      "images": [],
+      "header": "<header class=\"fixed inset-x-0 top-0 z-50 text-paper mix-blend-difference\" data-tsd-source=\"/src/routes/index.tsx:17:9\"><nav class=\"flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]\" aria-label=\"Main\" data-tsd-source=\"/src/routes/index.tsx:18:11\"><a class=\"underline-offset-4 hover:underline\" href=\"#index\" data-tsd-source=\"/src/routes/index.tsx:19:13\">Index</a><ul class=\"flex gap-3 sm:gap-8\" data-tsd-source=\"/src/routes/index.tsx:20:13\"><li data-tsd-source=\"/src/routes/index.tsx:21:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#work\" data-tsd-source=\"/src/routes/index.tsx:22:17\">Work</a></li><li data-tsd-source=\"/src/routes/index.tsx:24:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#about\" data-tsd-source=\"/src/routes/index.tsx:25:17\">About</a></li><li data-tsd-source=\"/src/routes/index.tsx:27:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#approach\" data-tsd-source=\"/src/routes/index.tsx:28:17\">Approach</a></li><li data-tsd-source=\"/src/routes/index.tsx:30:15\"><a class=\"underline-offset-4 hover:underline\" href=\"#contact\" data-tsd-source=\"/src/routes/index.tsx:31:17\">Contact</a></li></ul></nav></header>",
+      "progress": "matrix(0, 0, 0, 1, 0, 0)"
+    },
+    "status": "passed",
+    "screenshot": "/tmp/browser/portfolio/preview-phone-contact.png"
+  }
+]

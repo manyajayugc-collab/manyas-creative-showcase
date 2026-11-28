@@ -1,0 +1,11 @@
+{
+  "route": "/",
+  "pages": "Single-page portfolio; all internal links are section anchors.",
+  "build": "passed",
+  "routing_test": "passed",
+  "desktop_phone": "All sections, all 36 opening photos and other project images, navigation, orbit links, hero CTA, return link and scroll progress verified.",
+  "media": "No video or canvas on source. No static media replacements.",
+  "motion": "Opening collage, hero drift and orbit rotation restored; opening zoom easing is reconstructed. Scroll-triggered reveals remain in their settled visible state.",
+  "source_controls": "No phone hamburger menu, popups, accordions, tabs or carousel. Contact destinations preserved without initiating email/phone actions. Source badge dismissal showed no visible removal; imported badges retain the same behavior.",
+  "normal_flow": "No pinned sections moved into normal flow."
+}
