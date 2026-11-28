@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState, type CSSProperties } from "re
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/site.css?raw";
 import openingCSS from "../styles/opening.css?raw";
-import { OPENING_ROLL_MS, OPENING_ZOOM_MS, OPENING_TOTAL_MS } from "../lib/portfolio-motion";
+import { OPENING_ROLL_MS, OPENING_PAUSE_MS, OPENING_ZOOM_MS, OPENING_TOTAL_MS } from "../lib/portfolio-motion";
 import editorial01 from "../assets/editorial/editorial-01-00.jpg.asset.json";
 import editorial02 from "../assets/editorial/editorial-02-00.jpg.asset.json";
 import editorial03 from "../assets/editorial/editorial-03-00.jpg.asset.json";
@@ -109,37 +109,45 @@ function Index() {
 
 function PortfolioOpening({ onEntered }: { onEntered: () => void }) {
   const [phase, setPhase] = useState("rolling");
+  const landingTile = useRef<HTMLElement>(null);
+  const [tileBounds, setTileBounds] = useState<{ left: number; top: number; width: number; height: number } | null>(null);
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       setPhase("done");
       onEntered();
       return;
     }
-    const zoom = window.setTimeout(() => setPhase("zooming"), OPENING_ROLL_MS);
-    const reveal = window.setTimeout(() => setPhase("revealing"), OPENING_ROLL_MS + OPENING_ZOOM_MS);
+    const pause = window.setTimeout(() => {
+      const bounds = landingTile.current?.getBoundingClientRect();
+      if (bounds) setTileBounds({ left: bounds.left, top: bounds.top, width: bounds.width, height: bounds.height });
+      setPhase("paused");
+    }, OPENING_ROLL_MS);
+    const zoom = window.setTimeout(() => setPhase("zooming"), OPENING_ROLL_MS + OPENING_PAUSE_MS);
+    const reveal = window.setTimeout(() => setPhase("revealing"), OPENING_ROLL_MS + OPENING_PAUSE_MS + OPENING_ZOOM_MS);
     const done = window.setTimeout(() => { setPhase("done"); onEntered(); }, OPENING_TOTAL_MS);
-    return () => { window.clearTimeout(zoom); window.clearTimeout(reveal); window.clearTimeout(done); };
+    return () => { window.clearTimeout(pause); window.clearTimeout(zoom); window.clearTimeout(reveal); window.clearTimeout(done); };
   }, [onEntered]);
   if (phase === "done") return null;
   return (
     <div className={`portfolio-opening opening-${phase}`} role="button" tabIndex={0}
       aria-label="Enter Manya Jayabalan’s portfolio" data-opening-phase={phase}
-      style={{ "--opening-zoom-duration": `${OPENING_ZOOM_MS}ms` } as CSSProperties}
+      style={{ "--opening-zoom-duration": `${OPENING_ZOOM_MS}ms`, "--opening-roll-duration": `${OPENING_ROLL_MS}ms` } as CSSProperties}
       onClick={() => { setPhase("done"); onEntered(); }}
       onKeyDown={(event) => { if (["Enter", " ", "Escape"].includes(event.key)) { event.preventDefault(); setPhase("done"); onEntered(); } }}>
       <div className="opening-scene" aria-hidden="true">
         {Array.from({ length: 8 }, (_, row) => (
           <div className={`opening-row opening-row-${row}`} key={row}>
-            {Array.from({ length: 8 }, (_, col) => {
+            {Array.from({ length: row === 3 ? 9 : 8 }, (_, col) => {
               const index = row * 8 + col;
               const frame = String((index % 36) + 1).padStart(2, "0");
-              const image = index % 2 === 0 ? editorialImages[(index / 2) % editorialImages.length] : `/site-assets/opening-${frame}.webp`;
-              return <figure className="opening-still" key={frame}><img src={image} alt="" decoding="async" loading="eager" draggable={false} /><span className="opening-frame-number">{frame}</span></figure>;
+              const isLanding = row === 3 && col === 4;
+              const image = isLanding ? "/site-assets/07e0443d0bf71256.jpg" : index % 2 === 0 ? editorialImages[(index / 2) % editorialImages.length] : `/site-assets/opening-${frame}.webp`;
+              return <figure ref={isLanding ? landingTile : undefined} className={`opening-still${isLanding ? " opening-landing-tile" : ""}`} key={`${row}-${col}`}><img src={image} alt="" decoding="async" loading="eager" draggable={false} /><span className="opening-frame-number">{frame}</span></figure>;
             })}
           </div>
         ))}
       </div>
-      <div className="opening-destination" aria-hidden="true"><img className="archive" src="/site-assets/07e0443d0bf71256.jpg" alt="" /><div className="opening-destination-shade" /></div>
+      {tileBounds && <div className="opening-destination" aria-hidden="true" style={{ "--tile-left": `${tileBounds.left}px`, "--tile-top": `${tileBounds.top}px`, "--tile-width": `${tileBounds.width}px`, "--tile-height": `${tileBounds.height}px` } as CSSProperties}><img className="archive" src="/site-assets/07e0443d0bf71256.jpg" alt="" /><div className="opening-destination-shade" /></div>}
     </div>
   );
 }
