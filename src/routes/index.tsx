@@ -1,19 +1,43 @@
-import type { CSSProperties } from "react";
+import { useEffect, useState, type CSSProperties } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/site.css?raw";
+import openingCSS from "../styles/opening.css?raw";
 
 export const Route = createFileRoute("/")({
-  head: () => ({ meta: [{ title: "Manya Jayabalan — Brand Strategy Portfolio" }] }),
+  head: () => ({ meta: [
+    { title: "Manya Jayabalan — Brand Strategy Portfolio" },
+    { name: "description", content: "Manya Jayabalan explores consumer psychology, culture and brand strategy through six studies of identity, desire and perceived value." },
+    { property: "og:title", content: "Manya Jayabalan — Brand Strategy Portfolio" },
+    { property: "og:description", content: "Six studies exploring the intersection of consumer psychology, culture and brand strategy." },
+    { property: "og:type", content: "website" },
+    { name: "twitter:card", content: "summary_large_image" },
+  ] }),
   staticData: { importedDocument: { html: { "lang": "en" }, body: {  } } },
   component: Index,
 });
 
 function Index() {
+  const [scrollProgress, setScrollProgress] = useState(0);
+  useEffect(() => {
+    const update = () => {
+      const range = document.documentElement.scrollHeight - window.innerHeight;
+      setScrollProgress(range > 0 ? Math.min(1, Math.max(0, window.scrollY / range)) : 0);
+    };
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
+  }, []);
   return (
     <>
       <style>{capturedCSS}</style>
+      <style>{openingCSS}</style>
+      <PortfolioOpening />
       <main>
-        <div className={"fixed left-0 top-0 z-[60] h-[3px] w-full \x6frigin-left \x73cale-x-0 \x62g-paper \x6dix-blend-difference"} style={{ transform: "scaleX(0)" }} aria-hidden="true" />
+        <div className={"fixed left-0 top-0 z-[60] h-[3px] w-full \x6frigin-left \x73cale-x-0 \x62g-paper \x6dix-blend-difference"} style={{ transform: `scaleX(${scrollProgress})` }} aria-hidden="true" />
         <header className={"fixed \x69nset-x-0 top-0 z-50 text-paper \x6dix-blend-difference"}>
           <nav className="flex items-center justify-between gap-4 px-5 py-4 font-sans text-[10px] font-light uppercase tracking-[0.12em] sm:px-10 sm:py-6 sm:text-xs sm:tracking-[0.22em]" aria-label="Main">
             <a className={"\x75nderline-offset-4 \x68over:\x75nderline"} href="#index">Index</a>
@@ -63,6 +87,39 @@ function Index() {
       <ImportedAsideEditWithLovable />
       <ImportedAsideEditWithLovable2 />
     </>
+  );
+}
+
+function PortfolioOpening() {
+  const [phase, setPhase] = useState("rolling");
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      setPhase("done");
+      return;
+    }
+    const zoom = window.setTimeout(() => setPhase("zooming"), 3200);
+    const reveal = window.setTimeout(() => setPhase("revealing"), 4800);
+    const done = window.setTimeout(() => setPhase("done"), 5250);
+    return () => { window.clearTimeout(zoom); window.clearTimeout(reveal); window.clearTimeout(done); };
+  }, []);
+  if (phase === "done") return null;
+  return (
+    <div className={`portfolio-opening opening-${phase}`} role="button" tabIndex={0}
+      aria-label="Enter Manya Jayabalan’s portfolio" data-opening-phase={phase}
+      onClick={() => setPhase("done")}
+      onKeyDown={(event) => { if (["Enter", " ", "Escape"].includes(event.key)) { event.preventDefault(); setPhase("done"); } }}>
+      <div className="opening-scene" aria-hidden="true">
+        {Array.from({ length: 6 }, (_, row) => (
+          <div className={`opening-row opening-row-${row}`} key={row}>
+            {Array.from({ length: 6 }, (_, col) => {
+              const frame = String(row * 6 + col + 1).padStart(2, "0");
+              return <figure className="opening-still" key={frame}><img src={`/site-assets/opening-${frame}.webp`} alt="" decoding="async" loading="eager" draggable={false} /><span className="opening-frame-number">{frame}</span></figure>;
+            })}
+          </div>
+        ))}
+      </div>
+      <div className="opening-destination" aria-hidden="true"><img className="archive" src="/site-assets/07e0443d0bf71256.jpg" alt="" /><div className="opening-destination-shade" /></div>
+    </div>
   );
 }
 
