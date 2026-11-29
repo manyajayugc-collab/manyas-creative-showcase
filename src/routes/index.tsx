@@ -863,9 +863,6 @@ function ImportedSectionLetSTalkmeaning() {
             <span className="block overflow-hidden">
               <span className="reveal-text block"><MovingWords text="Let’s talk" /></span>
             </span>
-            <span className="block overflow-hidden">
-              <span className="reveal-text block italic"><MovingWords text="meaning." /></span>
-            </span>
           </h2>
         </div>
         <div className="grid gap-10 lg:grid-cols-12">
