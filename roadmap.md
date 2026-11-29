@@ -8,4 +8,5 @@
 - [x] Darken the lace slightly without reducing lettering clarity.
 - [x] Remove photo cropping and smooth text and image movement throughout.
 - [x] Verify the opening handoff and full photographs on desktop and phone.
-- [ ] Remove “meaning.” from Contact and verify the landing photograph fills the screen with a matching opening handoff.
+- [x] Remove “meaning.” from Contact and verify the landing photograph fills the screen with a matching opening handoff.
+- [ ] Verify all other photographs fit their frames without cropping models’ faces.
