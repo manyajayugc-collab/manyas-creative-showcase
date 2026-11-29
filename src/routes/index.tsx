@@ -36,6 +36,30 @@ function Index() {
   const [entered, setEntered] = useState(false);
   const enterPortfolio = useCallback(() => setEntered(true), []);
   useEffect(() => {
+    if (!entered || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const elements = Array.from(document.querySelectorAll<HTMLElement>("main .reveal-text, main .photo-slide, #approach > div > h2, #about p, #contact p, #contact li"))
+      .filter((element) => !element.parentElement?.closest(".reveal-text"));
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        const element = entry.target;
+        const image = element.querySelector("img");
+        const show = () => element.classList.add("motion-in");
+        if (image && !image.complete) void image.decode().catch(() => {}).then(show);
+        else show();
+        observer.unobserve(element);
+      }
+    }, { threshold: 0.05 });
+    for (const element of elements) {
+      element.classList.add("motion-ready");
+      observer.observe(element);
+    }
+    return () => {
+      observer.disconnect();
+      for (const element of elements) element.classList.remove("motion-ready", "motion-in");
+    };
+  }, [entered]);
+  useEffect(() => {
     const update = () => {
       const range = document.documentElement.scrollHeight - window.innerHeight;
       setScrollProgress(range > 0 ? Math.min(1, Math.max(0, window.scrollY / range)) : 0);
@@ -159,7 +183,9 @@ function MovingWords({ text }: { text: string }) {
     const element = ref.current;
     if (!element) return;
     const observer = new IntersectionObserver(([entry]) => {
-      setVisible(entry?.isIntersecting ?? false);
+      if (!entry?.isIntersecting) return;
+      setVisible(true);
+      observer.unobserve(element);
     }, { threshold: 0.15 });
     observer.observe(element);
     return () => observer.disconnect();
